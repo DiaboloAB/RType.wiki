@@ -1,9 +1,9 @@
 this page will describe how the project is built.
 
-# conan
+## conan
 
-# Cmake
+## Cmake
 
-# Cpack
+## Cpack
 
-# NSIS
+## NSIS

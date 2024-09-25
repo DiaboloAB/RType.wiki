@@ -1,4 +1,4 @@
-The project is built using a combination of tools, this section will help you if you want to build from source.
+The project is built using a combination of tools :
 
 
 ## Cmake

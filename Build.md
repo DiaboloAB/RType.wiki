@@ -17,3 +17,21 @@ cd RType
 ```
 And then to execute the project:
 
+
+
+
+## If you want to do everything manually
+here's the list of dependencies you need to have if don't want to install conan :
+
+* glm
+* asio
+* sfml
+* lua
+* noal_json
+
+
+
+
+
+
+

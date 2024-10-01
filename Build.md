@@ -13,7 +13,7 @@ For this project, you will need the following dependencies:
 ```git clone git@github.com:neo-jgrec/zappy.git
 git submodule update --init --recursive
 cd zappy
-make```
+make
 
 And then to execute the project:
 

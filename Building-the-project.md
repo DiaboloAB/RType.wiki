@@ -27,6 +27,7 @@ You can now access the client and server binaries in the /bin folder :
 ```
 
 > **If you want to do everything manually**
+
 here's the list of dependencies you need to have if don't want to install conan :
 
 * glm

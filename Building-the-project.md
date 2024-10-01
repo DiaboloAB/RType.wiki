@@ -15,8 +15,8 @@ For this project, you will need the following dependencies:
 
 **Using the tools at your disposal**
 
-```git clone git@github.com:neo-jgrec/zappy.git
-git clone git@github.com:neo-jgrec/zappy.git
+```
+git clone git@github.com:DiaboloAB/RType.git
 cd RType
 ./tools.sh build
 ```
@@ -32,11 +32,11 @@ You can now access the client and server binaries in the /bin folder :
 
 here's the list of dependencies you need to have if don't want to install conan :
 
-* glm
-* asio
-* sfml
-* lua
-* noal_json
+* glm > cci.20230113
+* asio > 1.30
+* sfml > 2.6
+* lua > 5.4
+* nlohmann_json > 3.11
 
 ***
 

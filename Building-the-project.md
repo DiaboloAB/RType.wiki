@@ -1,5 +1,3 @@
-# Building the project
-
 ## From source
 
 For this project, you will need the following dependencies:

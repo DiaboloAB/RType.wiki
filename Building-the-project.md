@@ -18,7 +18,7 @@ For this project, you will need the following dependencies:
 ```
 git clone git@github.com:DiaboloAB/RType.git
 cd RType
-./tools.sh build
+./tools.sh build ( or windows_build if on windows )
 ```
 
 You can now access the client and server binaries in the /bin folder :

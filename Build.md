@@ -14,6 +14,6 @@ For this project, you will need the following dependencies:
 git submodule update --init --recursive
 cd zappy
 make
-
+```
 And then to execute the project:
 

@@ -15,10 +15,13 @@ git clone git@github.com:neo-jgrec/zappy.git
 cd RType
 ./tools.sh build
 ```
-And then to execute the project:
 
+You can now access the client and server binaries in the /bin folder :
 
-
+```
+./bin/Rtype-server -p <port>
+./bin/Rtype-client -p <port> -i <ip adress>
+```
 
 ## If you want to do everything manually
 here's the list of dependencies you need to have if don't want to install conan :

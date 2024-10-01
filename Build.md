@@ -3,7 +3,7 @@
 The project is built using a combination of tools :
 
 > ### Cmake
-> Is in charge of compilling and linking all files of the project.
+> Is in charge of compilling and linking all files of the project.\n
 > how to install cmake
 
 > ### conan

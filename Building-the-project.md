@@ -3,6 +3,8 @@ To install the project you have two options :
 - clone the repository and build it from source
 - download the installer
 
+***
+
 ## From source
 
 For this project, you will need the following dependencies:
@@ -26,8 +28,6 @@ You can now access the client and server binaries in the /bin folder :
 ./bin/Rtype-client -p <port> -i <ip adress>
 ```
 
-***
-
 **If you want to do everything manually**
 
 here's the list of dependencies you need to have if don't want to install conan :
@@ -37,6 +37,8 @@ here's the list of dependencies you need to have if don't want to install conan 
 * sfml
 * lua
 * noal_json
+
+***
 
 ## The installer
 

@@ -11,7 +11,7 @@ For this project, you will need the following dependencies:
 * cmake to build the project.
 * gcc or clang to compile the project.
 
-> Using the tools at your disposal
+###  Using the tools at your disposal
 
 ```git clone git@github.com:neo-jgrec/zappy.git
 git clone git@github.com:neo-jgrec/zappy.git
@@ -26,7 +26,7 @@ You can now access the client and server binaries in the /bin folder :
 ./bin/Rtype-client -p <port> -i <ip adress>
 ```
 
-> If you want to do everything manually
+### If you want to do everything manually
 here's the list of dependencies you need to have if don't want to install conan :
 
 * glm

@@ -36,5 +36,3 @@ here's the list of dependencies you need to have if don't want to install conan 
 
 
 
-
-

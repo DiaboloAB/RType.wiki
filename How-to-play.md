@@ -11,8 +11,8 @@ here's a gameplay video of the first level to get a better idea of what it looks
 > all keys can be changed in the settings  
 > the following are the defaults keys
 
-move-up: up-arrow
-move-down: down-arrow
+move-up: up-arrow  
+move-down: down-arrow  
 
 
 ### settings

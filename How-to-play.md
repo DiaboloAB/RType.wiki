@@ -8,7 +8,7 @@ here's a gameplay video of the first level to get a better idea of what it looks
 
 ### controls
 
-> all keys can be changed in the settings.
+> all keys can be changed in the settings  
 > the following are the defaults
 
 move-up: up-arrow

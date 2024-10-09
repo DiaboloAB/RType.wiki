@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the RType wiki!\r
+Welcome to the RType wiki! <br>
 In this wiki you can access informations about many topics!
 
 # General use

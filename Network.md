@@ -127,3 +127,5 @@ If you want to run your server with a specific host and port, use the following 
 ```
 
 # Protocol
+
+Our network protocol works via UDP with a Packet system. Its overall operation and all packets are described in [RFC-53952](https://github.com/DiaboloAB/RType/blob/main/docs/rfc-53952.txt).

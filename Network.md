@@ -1,3 +1,14 @@
-# Introduction
+<div style="text-align:center">
+  <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
+</div>
 
-Afin de creer vos propres instances network (client / server) au sein du projet, il est important de prendre connaissance du protocole de communication entre client et server disponible dans le document: [RFC-53952](https://github.com/DiaboloAB/RType/blob/main/docs/rfc-53952.txt)
+In this section, you'll have every informations about Network in the project.
+
+## Summary
+  - [Introduction](#introduction)
+  - [Client & server launching](#client-&-server-launching)
+
+## Introduction
+test
+## Client & server launching
+test2

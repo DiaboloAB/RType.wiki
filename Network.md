@@ -70,14 +70,22 @@ For the game launch of a client, our approach is based on a classic game startup
 
 ### Bonus
 
-Si vous voulez toutefois reseigner les champs nécessaires au lancement de votre jeu côté client, un mode debug est mis à disposition permettant de choisir son host et son port:
+If you would like to specify the necessary fields for launching your game on the client side, a debug mode is available that allows you to choose your host and port.
 
+**Linux**
 ```bash
 ./r-type_client --debug [HOST] [PORT]
 
-// Example
+# Example
 ./r-type_client --debug 127.0.0.1 4242
 ```
 
+**Windows**
+```powershell
+.\r-type_client.exe --debug [HOST] [PORT]
+
+# Example
+.\r-type_client.exe --debug 127.0.0.1 4242
+```
 
 # Protocol

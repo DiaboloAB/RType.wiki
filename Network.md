@@ -9,6 +9,8 @@
      - [Network library choice](#network-library-choice)
      - [Communication between client & server](#communication-between-client--server)
   - [Client & server launching](#client--server-launching)
+     - [Client launching](#client-launching)
+     - [Server launching](#server-launching)
   - [Protocol](#protocol)
 
 # Network Specifications

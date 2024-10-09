@@ -47,5 +47,37 @@ While Boost.Asio is feature-rich, Asio provides the exact functionality needed f
 In summary, Asio was chosen for its lightweight design, support for both UDP and TCP, and ability to meet our project's cross-platform requirements. We will proceed with UDP as the primary protocol, carefully evaluating and justifying any potential inclusion of TCP based on specific project needs.
 
 ## Communication between client & server
+
+TODO
+
 # Client & server launching
+
+First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)
+
+## Client Launching
+
+For the game launch of a client, our approach is based on a classic game startup process. Similar to VALORANT, Overwatch, and Minecraft, no parameters are required—just an executable to run. The program will automatically retrieve the player’s IP and use the first available port on their machine. The only connection needed occurs in the menu, where the server’s host and port are requested for the player to connect.
+
+### Linux
+```bash
+./r-type_client
+```
+
+### Windows
+```powershell
+.\r-type_client.exe
+```
+
+### Bonus
+
+Si vous voulez toutefois reseigner les champs nécessaires au lancement de votre jeu côté client, un mode debug est mis à disposition permettant de choisir son host et son port:
+
+```bash
+./r-type_client --debug [HOST] [PORT]
+
+// Example
+./r-type_client --debug 127.0.0.1 4242
+```
+
+
 # Protocol

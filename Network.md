@@ -16,7 +16,7 @@
 
 #### Introduction
 
-In our project, network communication between the server and client is a crucial aspect that must be optimized and robust. One of the primary constraints is the requirement to use UDP communication between the server and client. After researching potential network libraries for C++ that support UDP, we initially considered **RakNet**, a cross-platform C++ library that provides TCP-like reliability features. However, due to project requirements, and after discussions with the educational team, we have decided to use **Asio** for this project.
+In our project, network communication between the server and client is a crucial aspect that must be optimized and robust. One of the primary constraints is the requirement to use UDP communication between the server and client. After researching potential network libraries for C++ that support UDP, we initially considered **RakNet**, a cross-platform C++ library that provides TCP-like reliability features. However, due to project requirements, and after discussions with the educational team, we have decided to use **Asio** for this project (see [Asio documentation](https://think-async.com/Asio/asio-1.30.2/doc/).
 
 #### Why Use UDP?
 
@@ -43,10 +43,7 @@ UDP (User Datagram Protocol) is commonly used in game development for sending da
 #### Conclusion on Asio vs. Boost.Asio
 While Boost.Asio is feature-rich, Asio provides the exact functionality needed for this project without the additional weight of the entire Boost library. Asio’s leaner structure allows us to focus on optimizing our network code for the specific needs of a multiplayer gaming environment, particularly when UDP is mandated.
 
-### Considerations for TCP
-
-Although our project mandates UDP, we recognize that there could be instances where TCP's reliable delivery could be advantageous, such as in cases of critical data transmission that must be guaranteed. While these cases are expected to be rare, we have chosen Asio for its support of both protocols, allowing for future adaptability should TCP use become justifiable.
-
+#### Conclusion
 In summary, Asio was chosen for its lightweight design, support for both UDP and TCP, and ability to meet our project's cross-platform requirements. We will proceed with UDP as the primary protocol, carefully evaluating and justifying any potential inclusion of TCP based on specific project needs.
 
 ### Communication between client & server

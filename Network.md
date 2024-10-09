@@ -16,7 +16,7 @@
 
 #### Introduction
 
-In our project, network communication between the server and client is a crucial aspect that must be optimized and robust. One of the primary constraints is the requirement to use UDP communication between the server and client. After researching potential network libraries for C++ that support UDP, we initially considered **RakNet**, a cross-platform C++ library that provides TCP-like reliability features. However, due to project requirements, and after discussions with the educational team, we have decided to use **Asio** for this project (see [Asio documentation](https://think-async.com/Asio/asio-1.30.2/doc/).
+In our project, network communication between the server and client is a crucial aspect that must be optimized and robust. One of the primary constraints is the requirement to use UDP communication between the server and client. After researching potential network libraries for C++ that support UDP, we initially considered **RakNet**, a cross-platform C++ library that provides TCP-like reliability features. However, due to project requirements, and after discussions with the educational team, we have decided to use **Asio** for this project (see [Asio documentation](https://think-async.com/Asio/asio-1.30.2/doc/)).
 
 #### Why Use UDP?
 

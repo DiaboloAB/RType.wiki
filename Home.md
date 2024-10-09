@@ -2,8 +2,8 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
-Welcome to the RType wiki! <br>
-In this wiki you can access informations about many topics!
+**Welcome to the RType wiki! <br>
+In this wiki you can access informations about many topics!**
 
 ## General use
   - [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)

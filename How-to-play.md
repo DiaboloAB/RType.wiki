@@ -6,7 +6,10 @@ In that level you will encounter different types of enemies and power-ups.
 here's a gameplay video of the first level to get a better idea of what it looks like:
 "here's a link"
 
-### controls
+
+***
+
+## controls
 
 > **all keys can be changed in the settings  
 > the following are the defaults keys**
@@ -21,7 +24,9 @@ combat:
 * charge-shot: space-bar  
 * fire-shot: release space-bar  
 
-### enemies
+***
+
+## enemies
 
 In game you will encounter multiple types of enemies, you can shoot them down with your laser.
 The 3 main types of enemies are the following:
@@ -32,7 +37,9 @@ The 3 main types of enemies are the following:
 - turret
 > a static turret shooting at the player
 
-### combat
+***
+
+## combat
 
 The combat system is pretty straightforward, each entity has a health value, when two entities collide the entity with the most health will lose health equal to the total health of the weaker entity and the entity with the least health will have it's health set to 0 and will thus cease to exist.
 
@@ -41,6 +48,7 @@ here is a graphical example:
 img 1
 
 img 2
- 
 
-### settings
+***
+
+## settings

@@ -69,7 +69,7 @@ For the game launch of a client, our approach is based on a classic game startup
 .\r-type_client.exe
 ```
 
-### Bonus
+### Optional: Specifying Host and Port
 
 If you would like to specify the necessary fields for launching your game on the client side, a debug mode is available that allows you to choose your host and port.
 
@@ -91,8 +91,8 @@ If you would like to specify the necessary fields for launching your game on the
 
 ## Server Launching
 
-As the client the server can be launched without specify any arguments.
-> **Warning**: The default value of the server or 127.0.0.1 for the host and 8581 for the port. It'll be accessible only on a local machine.
+The server can be launched without specifying any arguments when run as the client. <br>
+> **Warning**: By default, the server will use `127.0.0.1` as the host and `8581` as the port, making it accessible only on a local machine.
 
 ### Linux
 ```bash
@@ -102,6 +102,26 @@ As the client the server can be launched without specify any arguments.
 ### Windows
 ```powershell
 .\r-type_server.exe
+```
+
+### Optional: Specifying Host and Port
+
+If you want to run your server with a specific host and port, use the following command:
+
+**Linux**
+```bash
+./r-type_server -p [PORT] -H [HOST]
+
+# Example
+./r-type_server -p 4242 -H 127.0.0.2
+```
+
+**Windows**
+```powershell
+.\r-type_server -p [PORT] -H [HOST]
+
+# Example
+.\r-type_server -p 4242 -H 127.0.0.2
 ```
 
 # Protocol

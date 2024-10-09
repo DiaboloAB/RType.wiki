@@ -52,7 +52,8 @@ TODO
 
 # Client & server launching
 
-First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)
+First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)<br>
+To play a client need to connect to a server.
 
 ## Client Launching
 
@@ -86,6 +87,21 @@ If you would like to specify the necessary fields for launching your game on the
 
 # Example
 .\r-type_client.exe --debug 127.0.0.1 4242
+```
+
+## Server Launching
+
+As the client the server can be launched without specify any arguments.
+> **Warning**: The default value of the server or 127.0.0.1 for the host and 8581 for the port. It'll be accessible only on a local machine.
+
+### Linux
+```bash
+./r-type_server
+```
+
+### Windows
+```powershell
+.\r-type_server.exe
 ```
 
 # Protocol

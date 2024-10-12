@@ -148,5 +148,10 @@ Here is an example.<br>
 
 ![image](https://github.com/user-attachments/assets/6c794e1b-44ad-46ff-8bac-d4d68c6d50f5)
 
-Dans cet exemple de communication, le client 
+Dans cet exemple de communication, le client lance la partie il envoit donc un packet d'event (ClientEvents) pour prévenir le server afin de lancer la partie pour tous les clients.
 
+> **Note** : L'ensemble du contenu du jeu, côté client est géré par des évenements envoyés au server permettant d'ajouter ses propres évennements pour plus de contenu.
+
+Au lancement du jeu, le server va envoyer les packet création des différentes entités (joueurs, monstres, bullet...) aux clients (CreateEntity) afin que chaque client puisse afficher le contenu du jeu.
+
+> **Note** : Les packets indispensables nécessitant validation sont les packet HiClient, CreateEntity, DestroyEntity.

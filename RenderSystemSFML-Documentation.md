@@ -1,3 +1,7 @@
+<div style="text-align:center">
+  <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
+</div>
+
 The RenderSystemSFML is a custom rendering system for the RType game, utilizing the SFML library for graphics, sound, and user input. It manages the game window, renders sprites and text, handles user interactions like keyboard and mouse events, and manages audio playback.
 # **Why SFML?**
 

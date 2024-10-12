@@ -138,3 +138,10 @@ Here is an example.<br>
 
 As soon as the client knows the server's host and port, it sends a connection attempt packet (HiServer) to the server. Once the server receives this packet, it registers the client and sends a confirmation packet (HiClient) in return. If this packet is not received, the client retries the connection (a timeout feature will be added later in the project development).<br>
 Since the protocol is UDP only, packet loss is possible, so the server must ensure that the client has received the connection packet. To do this, acknowledgment packets (PacketValidation) are implemented. The server only finalizes the connection once the HiClient packet acknowledgment is received.
+
+## Inside the game
+
+Here is an example.<br>
+
+![image](https://github.com/user-attachments/assets/4be75cd7-8dcd-40b5-8f53-7cc2c81200b2)
+

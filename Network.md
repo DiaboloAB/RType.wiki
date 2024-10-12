@@ -134,7 +134,7 @@ Our network protocol works via UDP with a Packet system. Its overall operation a
 
 Here is an example.<br>
 
-![image](https://github.com/user-attachments/assets/f4cfb0c5-44f7-4c23-9e25-268e661d6015)
+![image](https://github.com/user-attachments/assets/9ad4050e-9b9c-4901-820b-86c826f4ce82)
 
 As soon as the client knows the server's host and port, it sends a connection attempt packet (HiServer) to the server. Once the server receives this packet, it registers the client and sends a confirmation packet (HiClient) in return. If this packet is not received, the client retries the connection (a timeout feature will be added later in the project development).<br>
 Since the protocol is UDP only, packet loss is possible, so the server must ensure that the client has received the connection packet. To do this, acknowledgment packets (PacketValidation) are implemented. The server only finalizes the connection once the HiClient packet acknowledgment is received.

@@ -1,3 +1,7 @@
+<div style="text-align:center">
+  <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
+</div>
+
 ## the game
 
 R-Type is a horizontal Shoot’em’up, in that sense you will play a combat ship that evolve in a level that goes form right to left at a fixed rate.

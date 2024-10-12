@@ -48,3 +48,77 @@ here's the list of dependencies you need to have if don't want to install conan 
 
 
 
+
+# Client & server launching
+
+First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)<br>
+To play a client need to connect to a server.
+
+## Client Launching
+
+For the game launch of a client, our approach is based on a classic game startup process. Similar to VALORANT, Overwatch, and Minecraft, no parameters are required—just an executable to run. The program will automatically retrieve the player’s IP and use the first available port on their machine. The only connection needed occurs in the menu, where the server’s host and port are requested for the player to connect.
+
+### Linux
+```bash
+./r-type_client
+```
+
+### Windows
+```powershell
+.\r-type_client.exe
+```
+
+### Optional: Specifying Host and Port
+
+If you would like to specify the necessary fields for launching your game on the client side, a debug mode is available that allows you to choose your host and port.
+
+**Linux**
+```bash
+./r-type_client --debug [HOST] [PORT]
+
+# Example
+./r-type_client --debug 127.0.0.1 4242
+```
+
+**Windows**
+```powershell
+.\r-type_client.exe --debug [HOST] [PORT]
+
+# Example
+.\r-type_client.exe --debug 127.0.0.1 4242
+```
+
+## Server Launching
+
+The server can be launched without specifying any arguments when run as the client. <br>
+> **Warning**: By default, the server will use `127.0.0.1` as the host and `8581` as the port, making it accessible only on a local machine.
+
+### Linux
+```bash
+./r-type_server
+```
+
+### Windows
+```powershell
+.\r-type_server.exe
+```
+
+### Optional: Specifying Host and Port
+
+If you want to run your server with a specific host and port, use the following command:
+
+**Linux**
+```bash
+./r-type_server -p [PORT] -H [HOST]
+
+# Example
+./r-type_server -p 4242 -H 127.0.0.2
+```
+
+**Windows**
+```powershell
+.\r-type_server -p [PORT] -H [HOST]
+
+# Example
+.\r-type_server -p 4242 -H 127.0.0.2
+```

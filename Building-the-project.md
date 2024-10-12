@@ -9,6 +9,10 @@ To install the project you have two options :
 
 ***
 
+  - [Client & server launching](#client--server-launching)
+     - [Client launching](#client-launching)
+     - [Server launching](#server-launching)
+
 ## From source
 
 For this project, you will need the following dependencies:

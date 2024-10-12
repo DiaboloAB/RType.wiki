@@ -7,6 +7,8 @@
 # Summary
   - [Game description](#game-description)
   - [Controls](#controls)
+      - [Movements](#movements)
+      - [Fire shots](#fire-shots)
   - [Enemies](#enemies)
   - [Combat Mechanics](#combat-mechanics)
   - [Settings](#settings)
@@ -21,15 +23,17 @@ For a better idea of the gameplay, check out this video of the first level: [R-T
 
 > **Note** : These are the default keys, each key is modifiable into the [game settings](#settings).
 
-movement:
-* move-up: up-arrow  
-* move-down: down-arrow  
-* move-left: left-arrow  
-* move-right: right-arrow  
+### Movements
 
-combat:
-* charge-shot: space-bar  
-* fire-shot: release space-bar  
+- Up:    arrow-up
+- Down:  arrow-down
+- Right: arrow-right
+- Left:  arrow-down
+
+### Fire shots
+
+- Classic shot: space-bar  
+- Charged shot: old space-bar  
 
 ***
 

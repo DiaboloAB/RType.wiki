@@ -33,11 +33,9 @@ For a better idea of the gameplay, check out this video of the first level: [R-T
 ### Fire shots
 
 - Classic shot: space-bar  
-- Charged shot: old space-bar  
+- Charged shot: old space-
 
-***
-
-## enemies
+# Bestiary
 
 In game you will encounter multiple types of enemies, you can shoot them down with your laser.
 The 3 main types of enemies are the following:

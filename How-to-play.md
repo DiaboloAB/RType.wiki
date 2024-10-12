@@ -13,14 +13,9 @@
 
 # Game description
 
-R-Type is a horizontal Shoot’em’up, in that sense you will play a combat ship that evolve in a level that goes form right to left at a fixed rate.
-In that level you will encounter different types of enemies and power-ups.
+R-Type is a classic horizontal shoot-’em-up where you control a combat spaceship navigating through levels that scroll from right to left at a steady pace. As you progress, you'll encounter various types of enemies and can collect power-ups to enhance your firepower and abilities.
 
-here's a gameplay video of the first level to get a better idea of what it looks like:
-"here's a link"
-
-
-***
+For a better idea of the gameplay, check out this video of the first level: [R-Type Level 1 Gameplay](https://youtu.be/pVWtI0426mU).
 
 ## controls
 

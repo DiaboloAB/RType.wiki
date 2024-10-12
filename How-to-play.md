@@ -17,10 +17,9 @@ R-Type is a classic horizontal shoot-’em-up where you control a combat spacesh
 
 For a better idea of the gameplay, check out this video of the first level: [R-Type Level 1 Gameplay](https://youtu.be/pVWtI0426mU).
 
-## controls
+# Controls
 
-> **all keys can be changed in the settings  
-> the following are the defaults keys**
+> **Note** : These are the default keys, each key is modifiable into the [game settings](#game-settings).
 
 movement:
 * move-up: up-arrow  

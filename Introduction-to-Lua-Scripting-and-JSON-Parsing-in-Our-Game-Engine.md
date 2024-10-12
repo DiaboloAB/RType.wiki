@@ -1,3 +1,7 @@
+<div style="text-align:center">
+  <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
+</div>
+
 In the development of our game engine, we aim to provide a flexible and user-friendly environment that allows developers to easily extend and customize the game without directly modifying the core engine. To achieve this, we have chosen two key technologies: **Lua** for scripting and **JSON** for scene management. These technologies are integral to creating an accessible interface for users, allowing them to develop their own game logic, define scenes, and interact with the engine without needing advanced programming skills or recompilation of the engine itself.
 # **Why Not Develop Customs Solutions?**
 

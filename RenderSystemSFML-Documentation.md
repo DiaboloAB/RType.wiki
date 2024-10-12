@@ -77,3 +77,13 @@ void RenderSystemSFML::pollEvents() {
 ```
 
 - **System Architecture**:<br> The RenderSystemSFML serves as a system in the ECS framework, working alongside other systems like physics or collision handling to provide a seamless game experience.
+
+# **Challenges and Solutions**
+
+During development, several challenges arose that required specific solutions:
+
+- **Performance Optimization**:<br> Loading large textures caused initial slowdowns. A caching system using std::map was implemented to store already loaded textures, reducing load times significantly.
+
+- **Compilation Issues with CMake**:<br> Issues related to conan_toolchain.cmake and Unix Makefiles were resolved by ensuring proper dependency installation and adjusting build settings.
+
+- **Memory Management**:<br> Using std::unique_ptr for textures and sounds ensured automatic cleanup, preventing memory leaks and improving overall stability.

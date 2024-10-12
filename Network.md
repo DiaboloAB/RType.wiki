@@ -148,5 +148,5 @@ Here is an example.<br>
 
 ![image](https://github.com/user-attachments/assets/6c794e1b-44ad-46ff-8bac-d4d68c6d50f5)
 
-Dans cet exemple de communication, 
+Dans cet exemple de communication, le client 
 

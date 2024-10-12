@@ -19,7 +19,7 @@ For a better idea of the gameplay, check out this video of the first level: [R-T
 
 # Controls
 
-> **Note** : These are the default keys, each key is modifiable into the [game settings](#game-settings).
+> **Note** : These are the default keys, each key is modifiable into the [game settings](#settings).
 
 movement:
 * move-up: up-arrow  

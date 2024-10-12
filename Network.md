@@ -7,7 +7,7 @@
 # Summary
   - [Network Specifications](#network-specifications)
      - [Network library choice](#network-library-choice)
-     - [Communication between client & server](#communication-between-client--server)
+     - [Network architecture](#network-architecture)
   - [Client & server launching](#client--server-launching)
      - [Client launching](#client-launching)
      - [Server launching](#server-launching)
@@ -48,9 +48,9 @@ While Boost.Asio is feature-rich, Asio provides the exact functionality needed f
 ### Conclusion
 In summary, Asio was chosen for its lightweight design, support for both UDP and TCP, and ability to meet our project's cross-platform requirements. We will proceed with UDP as the primary protocol, carefully evaluating and justifying any potential inclusion of TCP based on specific project needs.
 
-## Communication between client & server
+## Network architecture
 
-TODO
+> **Note** : To see the global project architecture, click [here](https://drive.google.com/file/d/1Y_aq5phRnMzslVb5zKpemQD_VAKFRckF/view)
 
 # Client & server launching
 

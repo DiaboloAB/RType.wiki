@@ -2,16 +2,16 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
-**In this section, you’ll find all the information about the project setup and gameplay.**
+**In this section, you’ll find all the information about the game details and gameplay.**
 
 # Summary
-  - [The Game](#the-game)
+  - [Game description](#game-description)
   - [Controls](#controls)
   - [Enemies](#enemies)
   - [Combat Mechanics](#combat-mechanics)
   - [Settings](#settings)
 
-## the game
+# Game description
 
 R-Type is a horizontal Shoot’em’up, in that sense you will play a combat ship that evolve in a level that goes form right to left at a fixed rate.
 In that level you will encounter different types of enemies and power-ups.

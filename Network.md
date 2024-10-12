@@ -135,7 +135,7 @@ If you want to run your server with a specific host and port, use the following 
 
 ## Connection between Server and client
 
-Here is an example.<br>
+Here is an example connection sequence.<br>
 
 ![image](https://github.com/user-attachments/assets/9ad4050e-9b9c-4901-820b-86c826f4ce82)
 
@@ -144,14 +144,16 @@ Since the protocol is UDP only, packet loss is possible, so the server must ensu
 
 ## Inside the game
 
-Here is an example.<br>
+Here is an example communication sequence:
 
 ![image](https://github.com/user-attachments/assets/6c794e1b-44ad-46ff-8bac-d4d68c6d50f5)
 
-Dans cet exemple de communication, le client lance la partie il envoit donc un packet d'event (ClientEvents) pour prévenir le server afin de lancer la partie pour tous les clients.
+In this example, when the client starts the game, it sends an event packet (ClientEvents) to notify the server to start the game for all clients.
 
-> **Note** : L'ensemble du contenu du jeu, côté client est géré par des évenements envoyés au server permettant d'ajouter ses propres évennements pour plus de contenu.
+> **Note**: All in-game content on the client side is managed by events sent to the server, allowing for custom events to be added for additional content.
 
-Au lancement du jeu, le server va envoyer les packet création des différentes entités (joueurs, monstres, bullet...) aux clients (CreateEntity) afin que chaque client puisse afficher le contenu du jeu.
+At the start of the game, the server sends packets to create various entities (players, monsters, bullets, etc.) to the clients (CreateEntity) so that each client can display the game content.
 
-> **Note** : Les packets indispensables nécessitant validation sont les packet HiClient, CreateEntity, DestroyEntity.
+> **Note**: Packets considered essential and requiring acknowledgment are the HiClient, CreateEntity, and DestroyEntity packets.
+
+Once the game is set up for all clients, the server triggers the events it receives (e.g., player movement in this example) and performs the necessary actions (sending a MoveEntity packet to update the player's position on all clients).

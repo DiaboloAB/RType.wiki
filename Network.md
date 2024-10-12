@@ -12,6 +12,9 @@
      - [Client launching](#client-launching)
      - [Server launching](#server-launching)
   - [Protocol](#protocol)
+     - [Connection between Server and client](#connection-between-server-and-client)
+     - [Inside the game](#inside-the-game)
+
 
 # Network Specifications
 ## Network library choice
@@ -143,5 +146,7 @@ Since the protocol is UDP only, packet loss is possible, so the server must ensu
 
 Here is an example.<br>
 
-![image](https://github.com/user-attachments/assets/4be75cd7-8dcd-40b5-8f53-7cc2c81200b2)
+![image](https://github.com/user-attachments/assets/6c794e1b-44ad-46ff-8bac-d4d68c6d50f5)
+
+Dans cet exemple de communication, 
 

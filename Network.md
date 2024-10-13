@@ -52,6 +52,41 @@ In summary, Asio was chosen for its lightweight design, support for both UDP and
 
 > **Note** : To see the global project architecture, click [here](https://drive.google.com/file/d/1Y_aq5phRnMzslVb5zKpemQD_VAKFRckF/view)
 
+
+mermaid ---
+title: Network Management
+---
+flowchart TD
+    A[Client / Server] -->|Create Packet| C[APacket]
+    A --> |Get endpoint| B[Endpoint]
+    B --> D[serialize & SendNewData]
+    D --> |Insert if packet needs validation| F(Validation Queue)
+    C --> D
+    D --> |Packet Transmition|E[ReceiveData]
+    E --> |Deserialize & insert| G(ReceiveQueue)
+    G --> |Get & pop| H[NetworkSystem]
+    H --> PacketValidationHandler
+    PacketValidationHandler --> |Erase validated packet|F
+    H --> |Update game depending on packet|Handlers["CreateEntityHandler
+        DestroyEntityHandler
+        UpdateEntityHandler
+        MoveEntityHandler
+        PingHandler
+        HiServerHandler
+        HiClientHandler"]
+    H --> |Server only|ClientEventHandler
+    ClientEventHandler --> |Manage Client Event|NetworkEventHandler
+    NetworkEventHandler --> Events["MoveUpEvent
+                                    MoveDownEvent
+                                    MoveRightEvent
+                                    MoveLeftEvent
+                                    StopMoveUpEvent
+                                    ..."]
+    C --> Packets["CreateEntityPacket
+                   DestroyEntityPacker
+                   MoveEntityPacket
+                   ..."]
+
 # Protocol
 
 > **Note** : Our network protocol works via UDP with a Packet system. Its overall operation and all packets are described in [RFC-53952](https://github.com/DiaboloAB/RType/blob/main/docs/rfc-53952.txt).

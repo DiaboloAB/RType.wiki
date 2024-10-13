@@ -2,65 +2,59 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
-To install the project you have two options :
+In this section, you’ll find all the information needed to install and launch the project.
 
-- clone the repository and build it from source
-- download the installer
-
-***
-
+# Installation
+  - [From source](#from-source)
+  - [Using the installer](#using-the-installer)
   - [Client & server launching](#client--server-launching)
      - [Client launching](#client-launching)
      - [Server launching](#server-launching)
 
 ## From source
 
-For this project, you will need the following dependencies:
+To compile this project, you’ll need the following dependencies:
+- **Conan** for third-party dependencies.
+- **CMake** to build the project.
+- **GCC** or **Clang** to compile the project.
 
-* conan to get 3rd party depencies
-* cmake to build the project.
-* gcc or clang to compile the project.
+### Using the provided tools
 
-**Using the tools at your disposal**
-
-```
+```bash
 git clone git@github.com:DiaboloAB/RType.git
 cd RType
-./tools.sh build ( or windows_build if on windows )
+./tools.sh build  # or windows_build if you are on Windows
 ```
 
-You can now access the client and server binaries in the /bin folder :
+The client and server binaries will then be accessible in the `/bin` folder:
 
-```
+```bash
 ./bin/Rtype-server -p <port>
-./bin/Rtype-client -p <port> -i <ip adress>
+./bin/Rtype-client -p <port> -i <IP address>
 ```
 
-**If you want to do everything manually**
+### Manual dependency installation
 
-here's the list of dependencies you need to have if don't want to install conan :
+If you prefer not to use Conan, make sure you have the following dependency versions:
+- **glm** > cci.20230113
+- **asio** > 1.30
+- **sfml** > 2.6
+- **lua** > 5.4
+- **nlohmann_json** > 3.11
 
-* glm > cci.20230113
-* asio > 1.30
-* sfml > 2.6
-* lua > 5.4
-* nlohmann_json > 3.11
+## Using the installer
 
-***
+> **Note**: Download the installer from [this link](https://github.com/DiaboloAB/RType/releases) and follow the instructions for a quick installation.
 
-## The installer
-
-
-
+---
 
 # Client & server launching
 
-First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)<br>
-To play a client need to connect to a server.
+Before starting, make sure you have successfully [built the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project). To play, a client must be connected to a server.
 
-## Client Launching
+## Client launching
 
-For the game launch of a client, our approach is based on a classic game startup process. Similar to VALORANT, Overwatch, and Minecraft, no parameters are required—just an executable to run. The program will automatically retrieve the player’s IP and use the first available port on their machine. The only connection needed occurs in the menu, where the server’s host and port are requested for the player to connect.
+For launching the client, the process is similar to other games like **VALORANT**, **Overwatch**, or **Minecraft**. No parameters are required—simply run the executable, which will automatically retrieve the player’s IP and use the first available port.
 
 ### Linux
 ```bash
@@ -74,7 +68,7 @@ For the game launch of a client, our approach is based on a classic game startup
 
 ### Optional: Specifying Host and Port
 
-If you would like to specify the necessary fields for launching your game on the client side, a debug mode is available that allows you to choose your host and port.
+A debug mode is available, allowing you to specify the host and port:
 
 **Linux**
 ```bash
@@ -92,10 +86,9 @@ If you would like to specify the necessary fields for launching your game on the
 .\r-type_client.exe --debug 127.0.0.1 4242
 ```
 
-## Server Launching
+## Server launching
 
-The server can be launched without specifying any arguments when run as the client. <br>
-> **Warning**: By default, the server will use `127.0.0.1` as the host and `8581` as the port, making it accessible only on a local machine.
+The server can be launched without specifying any arguments, like the client, using the default host `127.0.0.1` and port `8581` for local use.
 
 ### Linux
 ```bash
@@ -109,7 +102,7 @@ The server can be launched without specifying any arguments when run as the clie
 
 ### Optional: Specifying Host and Port
 
-If you want to run your server with a specific host and port, use the following command:
+To start the server with a specific host and port, use the following commands:
 
 **Linux**
 ```bash

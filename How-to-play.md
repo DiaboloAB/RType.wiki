@@ -11,6 +11,8 @@
       - [Fire shots](#fire-shots)
   - [Bestiary](#bestiary)
       - [Spawner](#spawner)
+      - [Flying ship](#flying-ship)
+      - [Turret](#turret)
   - [Combat Mechanics](#combat-mechanics)
   - [Settings](#settings)
 
@@ -49,11 +51,23 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 > - **HP**: 3
 > - **Action**: Spawn other ennemies.
 
-> spawn other enemies
-- flying ship
-> a flying ship that move in a predetermined pattern
-- turret
-> a static turret shooting at the player
+
+### Flying ship
+
+![image](https://github.com/user-attachments/assets/18b9ba37-459e-493a-9f5f-67424086becb)
+
+> #### Specs
+> - **HP**: 1
+> - **Action**: Move in a predetermined pattern.
+
+### Turret
+
+![image](https://github.com/user-attachments/assets/18b9ba37-459e-493a-9f5f-67424086becb)
+
+> #### Specs
+> - **HP**: 1
+> - **Action**: Shoot at the player.
+
 
 ***
 

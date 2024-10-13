@@ -75,7 +75,9 @@ The combat system is pretty straightforward, each entity has a health value, whe
 
 here is a graphical example:
 
-img 1
+before hiting an ennemy
+![image](https://github.com/user-attachments/assets/eaf32835-597a-4100-888c-c6fbe6315dbc)
+
 
 img 2
 

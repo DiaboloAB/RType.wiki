@@ -54,7 +54,7 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 
 ### Flying ship
 
-![image](https://github.com/user-attachments/assets/18b9ba37-459e-493a-9f5f-67424086becb)
+![image](https://github.com/user-attachments/assets/0bb9de1b-9c94-498c-bf24-444fd0cc41dc)
 
 > #### Specs
 > - **HP**: 1

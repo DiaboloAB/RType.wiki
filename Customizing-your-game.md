@@ -7,7 +7,7 @@
 ## Json configuration
 
 to add an animation to an entity you must add the *animator* component, let's take the example of the player:
-```cpp
+```json
 {
     "Animator": [
             {
@@ -73,7 +73,7 @@ That can be done inside a **Script**. The animator component has some methods un
 
 let's take a look at an example of a pratical use case:  
 
-```
+```cpp
 class AnimThrusterScript : public RType::ICppScript
 {
    public:

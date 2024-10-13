@@ -97,14 +97,14 @@ class AnimThrusterScript : public RType::ICppScript
 };
 ```
 
-> Here when the right arrow key is pressed:  
-> `if (gameContext._runtime->getKeyDown(KeyCode::RightArrow))`  
-> We get the animationList out of the Animator component:  
-> `AnimationList &animations = registry.get<Animator>(_entity).animations;`  
-> And we then play the "low" animation:  
-> `animations.playAnim("low");`
+Here when the right arrow key is pressed:  
+`if (gameContext._runtime->getKeyDown(KeyCode::RightArrow))`  
+We get the animationList out of the Animator component:  
+`AnimationList &animations = registry.get<Animator>(_entity).animations;`  
+And we then play the "low" animation:  
+`animations.playAnim("low");`
 
-> And if the RightArrow key is released we reset the animation by calling:
-> animations.playAnim("default");
+And if the RightArrow key is released we reset the animation by calling:
+animations.playAnim("default");
 
 That's all you need to animate any entity you want, have fun exploring the limit of the framerate!

@@ -64,21 +64,19 @@ To play a client need to connect to a server.
 
 ## Client Launching
 
-For the game launch of a client, our approach is based on a classic game startup process. Similar to VALORANT, Overwatch, and Minecraft, no parameters are required—just an executable to run. The program will automatically retrieve the player’s IP and use the first available port on their machine. The only connection needed occurs in the menu, where the server’s host and port are requested for the player to connect.
+For the game launch of a client, our approach is based on a classic game startup process. Similar to **VALORANT**, **Overwatch**, and **Minecraft**, no parameters are required—just an executable to run. The program will automatically retrieve the player’s IP and use the first available port on their machine. The only connection needed occurs in the menu, where the server’s host and port are requested for the player to connect.
 
 ### Linux
 
-bash
+```bash
 ./r-type_client
-
-
+```
 
 ### Windows
 
-powershell
+```powershell
 .\r-type_client.exe
-
-
+```
 
 ### Optional: Specifying Host and Port
 
@@ -86,22 +84,21 @@ If you would like to specify the necessary fields for launching your game on the
 
 **Linux**
 
-bash
+```bash
 ./r-type_client --debug [HOST] [PORT]
 
 # Example
 ./r-type_client --debug 127.0.0.1 4242
-
-
+```
 
 **Windows**
 
-powershell
+```powershell
 .\r-type_client.exe --debug [HOST] [PORT]
 
 # Example
 .\r-type_client.exe --debug 127.0.0.1 4242
-
+```
 
 
 ## Server Launching

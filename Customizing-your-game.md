@@ -42,9 +42,8 @@ to add an animation to an entity you must add the *animator* component, let's ta
             }
 }
 ```
-### the differents part of the component
 
-The animator is a list of individual animation, each animation is composed of 8 variables:
+The animator component is a list of individual animation, each animation is composed of 8 variables:
 - **name** ( name of the animation )
 - **speed** ( speed at which the animation is played, higher is faster )
 - **textrue** ( path to the sprite-sheet )
@@ -72,3 +71,29 @@ That can be done inside a **Script**. The animator component has some methods un
 `void PlayAnim(std::string animName)` the only method you truly need, play the animation that has the same name as the parameter you provide.  
 `std::string getCurrentAnim()` if you want to know wich animation is currently in play, return the name of that animation.
 
+let's take a look at an example of a pratical use case:  
+
+```
+class AnimThrusterScript : public RType::ICppScript
+{
+   public:
+    void update(mobs::Registry &registry, GameContext &gameContext) override
+    {
+        int speed = 300;
+        if (gameContext._runtime->getKeyDown(KeyCode::RightArrow))
+        {
+            AnimationList &animations = registry.get<Animator>(_entity).animations;
+            animations.playAnim("low");
+        }
+        if (gameContext._runtime->getKeyUp(KeyCode::RightArrow))
+        {
+            AnimationList &animations = registry.get<Animator>(_entity).animations;
+            animations.playAnim("default");
+        }
+    }
+    void setEntity(mobs::Entity entity) override { _entity = entity; }
+
+   private:
+    mobs::Entity _entity;
+};
+```

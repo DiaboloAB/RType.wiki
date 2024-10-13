@@ -2,15 +2,17 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
-In this section, you’ll find all the information needed to install and launch the project.
+**In this section, you’ll find all the information needed to install and launch the project.**
 
-# Installation
-  - [From source](#from-source)
-  - [Using the installer](#using-the-installer)
+# Summary
+  - [Installation](#installation)
+     - [From source](#from-source)
+     - [Using the installer](#using-the-installer)
   - [Client & server launching](#client--server-launching)
      - [Client launching](#client-launching)
      - [Server launching](#server-launching)
 
+# Installation
 ## From source
 
 To compile this project, you’ll need the following dependencies:
@@ -45,8 +47,6 @@ If you prefer not to use Conan, make sure you have the following dependency vers
 ## Using the installer
 
 > **Note**: Download the installer from [this link](https://github.com/DiaboloAB/RType/releases) and follow the instructions for a quick installation.
-
----
 
 # Client & server launching
 

@@ -13,12 +13,27 @@
      - [Server launching](#server-launching)
 
 # Installation
-## From source
+## Prerequisite
 
 To compile this project, you’ll need the following dependencies:
 - **Conan** for third-party dependencies.
 - **CMake** to build the project.
 - **GCC** or **Clang** to compile the project.
+
+### Install Conan
+
+> **Note** : If you encounter any issue, see [Conan installation](https://docs.conan.io/2/installation.html)
+
+#### Windows
+#### Linux
+### Install CMake
+#### Windows
+#### Linux
+### Install GCC or Clang
+#### Windows
+#### Linux
+
+## Build From source
 
 ### Using the provided tools
 
@@ -37,7 +52,7 @@ If you prefer not to use Conan, make sure you have the following dependency vers
 - **lua** > 5.4
 - **nlohmann_json** > 3.11
 
-## Using the installer
+## Build using the installer
 
 > **Note**: Download the installer from [this link](https://github.com/DiaboloAB/RType/releases) and follow the instructions for a quick installation.
 

@@ -1,7 +1,3 @@
-Voici la version corrigée et complétée avec un sommaire détaillé et des sous-sections pour les prérequis :
-
----
-
 <div style="text-align:center">
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
@@ -195,7 +191,3 @@ If you want to run your server with a specific host and port, use the following 
 # Example
 .\r-type_server -p 4242 -H 127.0.0.2
 ```
-
---- 
-
-Let me know if you need further customization!

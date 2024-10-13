@@ -11,6 +11,7 @@ In this wiki you can access informations about many topics!**
 
 ## Implementing your own features
   - [Animations](https://github.com/DiaboloAB/RType/wiki/Adding-animation-to-an-entity)
+  - [Game]
 
 ## Project specifications
   - [Scripting](https://github.com/DiaboloAB/RType/wiki/Introduction-to-Lua-Scripting-and-JSON-Parsing-in-Our-Game-Engine)

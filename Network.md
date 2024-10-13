@@ -52,8 +52,7 @@ In summary, Asio was chosen for its lightweight design, support for both UDP and
 
 > **Note** : To see the global project architecture, click [here](https://drive.google.com/file/d/1Y_aq5phRnMzslVb5zKpemQD_VAKFRckF/view)
 
-```
-mermaid ---
+```mermaid ---
 title: Network Management
 ---
 flowchart TD

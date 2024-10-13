@@ -6,7 +6,7 @@
 In this wiki you can access informations about many topics!**
 
 ## General use
-  - [Build & run the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)
+  - [Build & run the project](https://github.com/DiaboloAB/RType/wiki/Build-&-Run)
   - [Playing guide](https://github.com/DiaboloAB/RType/wiki/Playing-guide)
 
 ## Implementing your own features

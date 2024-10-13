@@ -51,8 +51,8 @@ A boolean variable to state if the entity should stay between scenes
 - **components**
 list of components attached to the entity, each component can be used in a scirpt in the following way:
 ```cpp
-    auto &position = registry.get<Transform>(_entity);
-    position.position = mlg::vec3(50, 100, 0): 
+    Transform &transform= registry.get<Transform>(_entity);
+    transform.position = mlg::vec3(50, 100, 0): 
 ```  
 
 

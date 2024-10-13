@@ -28,13 +28,6 @@ cd RType
 ./tools.sh build  # or windows_build if you are on Windows
 ```
 
-The client and server binaries will then be accessible in the `/bin` folder:
-
-```bash
-./bin/Rtype-server -p <port>
-./bin/Rtype-client -p <port> -i <IP address>
-```
-
 ### Manual dependency installation
 
 If you prefer not to use Conan, make sure you have the following dependency versions:

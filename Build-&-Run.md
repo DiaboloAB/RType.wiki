@@ -108,17 +108,15 @@ The server can be launched without specifying any arguments when run as the clie
 
 ### Linux
 
-bash
+```bash
 ./r-type_server
-
-
+```
 
 ### Windows
 
-powershell
+```powershell
 .\r-type_server.exe
-
-
+```
 
 ### Optional: Specifying Host and Port
 
@@ -126,18 +124,18 @@ If you want to run your server with a specific host and port, use the following 
 
 **Linux**
 
-bash
+```bash
 ./r-type_server -p [PORT] -H [HOST]
 
 # Example
 ./r-type_server -p 4242 -H 127.0.0.2
-
-
+```
 
 **Windows**
 
-powershell
+```powershell
 .\r-type_server -p [PORT] -H [HOST]
 
 # Example
 .\r-type_server -p 4242 -H 127.0.0.2
+```

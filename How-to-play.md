@@ -73,14 +73,14 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 
 The combat system is pretty straightforward, each entity has a health value, when two entities collide the entity with the most health will lose health equal to the total health of the weaker entity and the entity with the least health will have it's health set to 0 and will thus cease to exist.
 
-here is a graphical example:
+here is a graphical example with a player having the same amount of hp as a flying ship:
 
 before hiting an ennemy
-![image](https://github.com/user-attachments/assets/eaf32835-597a-4100-888c-c6fbe6315dbc)
+![image](https://github.com/user-attachments/assets/4a2f1789-b843-4def-bfd1-532f63abb8c9)
 
 
-img 2
+After
+![image](https://github.com/user-attachments/assets/b71e423d-5dc7-4bac-91e4-f3ac521bafa2)
 
-***
 
 ## settings

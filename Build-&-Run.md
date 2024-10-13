@@ -8,28 +8,15 @@
   - [Installation](#installation)
      - [Prerequisite](#prerequisite)
          - [Install Conan](#install-conan)
-             - [Windows](#windows)
-             - [Linux](#linux)
          - [Install CMake](#install-cmake)
-             - [Windows](#windows-1)
-             - [Linux](#linux-1)
          - [Install GCC or Clang](#install-gcc-or-clang)
-             - [Windows](#windows-2)
-             - [Linux](#linux-2)
      - [Build From source](#build-from-source)
          - [Using the provided tools](#using-the-provided-tools)
          - [Manual dependency installation](#manual-dependency-installation)
      - [Using the installer](#build-using-the-installer)
   - [Client & server launching](#client--server-launching)
      - [Client launching](#client-launching)
-         - [Linux](#linux-3)
-         - [Windows](#windows-3)
-         - [Optional: Specifying Host and Port](#optional-specifying-host-and-port)
      - [Server launching](#server-launching)
-         - [Linux](#linux-4)
-         - [Windows](#windows-4)
-         - [Optional: Specifying Host and Port](#optional-specifying-host-and-port-1)
-
 
 # Installation
 

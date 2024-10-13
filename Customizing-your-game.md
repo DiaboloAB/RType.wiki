@@ -79,7 +79,6 @@ class AnimThrusterScript : public RType::ICppScript
    public:
     void update(mobs::Registry &registry, GameContext &gameContext) override
     {
-        int speed = 300;
         if (gameContext._runtime->getKeyDown(KeyCode::RightArrow))
         {
             AnimationList &animations = registry.get<Animator>(_entity).animations;
@@ -97,3 +96,10 @@ class AnimThrusterScript : public RType::ICppScript
     mobs::Entity _entity;
 };
 ```
+
+> here when the right arrow key is pressed:
+> `if (gameContext._runtime->getKeyDown(KeyCode::RightArrow))`  
+> we get the animationList out of the Animator component:
+> `AnimationList &animations = registry.get<Animator>(_entity).animations;`  
+> and we then play the "low" animation:
+> `animations.playAnim("low");`

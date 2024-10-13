@@ -1,0 +1,74 @@
+<div style="text-align:center">
+  <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
+</div>
+
+# Adding animation to an entity
+
+## Json configuration
+
+to add an animation to an entity you must add the *animator* component, let's take the example of the player:
+```
+{
+    "Animator": [
+            {
+              "name": "default",
+              "speed": 1,
+              "texture": "assets/graphics/player/ship/idle.png",
+              "frameCount": 1,
+              "frameSize": [32, 16],
+              "scale": [2, 2],
+              "rotation": 0,
+              "loop": true
+            },
+            {
+              "name": "down",
+              "speed": 1,
+              "texture": "assets/graphics/player/ship/down.png",
+              "frameCount": 1,
+              "frameSize": [32, 16],
+              "scale": [2, 2],
+              "rotation": 0,
+              "loop": false
+            },
+            {
+              "name": "up",
+              "speed": 1,
+              "texture": "assets/graphics/player/ship/up.png",
+              "frameCount": 1,
+              "frameSize": [32, 16],
+              "scale": [2, 2],
+              "rotation": 0,
+              "loop": false
+            }
+}
+```
+### the differents part of the component
+
+The animator is a list of individual animation, each animation is composed of 8 variables:
+- **name** ( name of the animation )
+- **speed** ( speed at which the animation is played, higher is faster )
+- **textrue** ( path to the sprite-sheet )
+- **frameCount** ( number of frames in the animation )
+- **frameSize** ( size of a frame inside the sprite-sheet )
+- **scale** ( scale of the animation in game, 1 is the default size )
+- **rotation** ( how the sprite is rotated in game )
+- **loop** ( should the animation be played only once or not ? )
+
+###  **! Beware !**
+the **name** of the first animation must always be set to **"default"** because it is the first animation to be played when the entity spawn.  
+it is therefor important that **loop** is set to true or your entity will stop it's animation at the first cycle.
+
+It is also important to note that **the name of each animation must be unique** because they are called using their names ( and not with indexes or anything else )
+
+apart from that case all other variables are self explanatory.
+
+***
+
+## Script configuration
+
+Once you have setup your list of animation in your Json file you might want to control which animation is played at a certain time.
+That can be done inside a **Script**. The animator component has some methods under the hood for you to use.
+
+`void PlayAnim(std::string animName)` the only method you truly need, play the animation that has the same name as the parameter you provide.  
+`std::string getCurrentAnim()` if you want to know wich animation is currently in play, return the name of that animation.
+

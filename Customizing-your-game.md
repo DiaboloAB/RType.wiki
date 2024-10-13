@@ -115,7 +115,7 @@ The animator component is a list of individual animation, each animation is comp
 - **rotation** ( how the sprite is rotated in game )
 - **loop** ( should the animation be played only once or not ? )
 
-###**Beware!**
+### **Beware!**
 the **name** of the first animation must always be set to **"default"** because it is the first animation to be played when the entity spawn.  
 it is therefor important that **loop** is set to true or your entity will stop it's animation at the first cycle.
 

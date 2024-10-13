@@ -11,6 +11,7 @@ In this wiki you can access informations about many topics!**
 
 ## Implementing your own features
   - [Game](https://github.com/DiaboloAB/RType/wiki/How-to-create-a-game-%3F)
+  - [Customizing your game](https://github.com/DiaboloAB/RType/wiki/Customizing-your-game)
 
 ## Project specifications
   - [Scripting](https://github.com/DiaboloAB/RType/wiki/Introduction-to-Lua-Scripting-and-JSON-Parsing-in-Our-Game-Engine)

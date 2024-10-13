@@ -47,6 +47,7 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 
 > #### Specs
 > - **HP**: 3
+> - **Action**: Spawn other ennemies.
 
 > spawn other enemies
 - flying ship

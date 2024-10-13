@@ -14,6 +14,7 @@
       - [Flying ship](#flying-ship)
       - [Turret](#turret)
   - [Combat Mechanics](#combat-mechanics)
+      - [Collides](#collides)
   - [Settings](#settings)
 
 # Game description
@@ -84,4 +85,4 @@ After hitting it:
 ![image](https://github.com/user-attachments/assets/b71e423d-5dc7-4bac-91e4-f3ac521bafa2)
 
 
-## settings
+# Settings

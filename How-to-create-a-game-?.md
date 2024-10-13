@@ -182,3 +182,86 @@ Represents a power-up that the player can shoot.
 ## **Summary**<br>
 
 This example demonstrates how you can extend the game by adding additional entities like bullets, enemies, and power-ups while keeping the JSON structure simple and modular. The associated C++ scripts control movement, attacks, collisions, and power-up effects, providing a clean separation between game data (defined in JSON) and game logic (implemented in C++).
+
+## **Documentation for Creating Interaction Scripts in RType**<br>
+
+**Introduction**:<br>
+
+This documentation aims to explain how to develop and integrate custom C++ scripts to add dynamic interactions in the scenes of the RType game. Scripts enable responding to player inputs and altering the game state accordingly.
+
+**Prerequisites**:<br>
+- Basic knowledge of C++
+- Understanding of the RType project structure
+- Access to the JSON configuration files for scenes
+
+**Creating a C++ Script**:<br>
+Each script should be defined in a .h and .cpp file and must inherit from RType::ICppScript. Here is an example of a simple script:
+
+```
+#ifndef HELLOWORLD_H
+#define HELLOWORLD_H
+
+#include "ICppScript.h"
+#include <iostream>
+
+namespace RType {
+
+class HelloWorldScript : public RType::ICppScript {
+   public:
+    void update(mobs::Registry &registry, GameContext &gameContext) override;
+    void setEntity(mobs::Entity entity) override;
+
+   private:
+    mobs::Entity _entity;
+};
+
+}  // namespace RType
+
+#endif  // HELLOWORLD_H
+
+```
+
+The script must implement at least the update method to define the logic to be executed at each game update.
+
+```
+#include "HelloWorldScript.h"
+
+namespace RType {
+
+void HelloWorldScript::update(mobs::Registry &registry, GameContext &gameContext)
+{
+    if (gameContext._runtime->getKeyDown(KeyCode::H))
+    {
+        std::cout << "Hello, World! from " << _entity << std::endl;
+        gameContext._sceneManager._nextScene = "scene1.json";
+    }
+}
+
+void HelloWorldScript::setEntity(mobs::Entity entity) 
+{
+    _entity = entity;
+}
+
+}  // namespace RType
+```
+
+The script can be attached to an entity in a JSON configuration file for a scene:
+
+```
+{
+  "entities": [
+    {
+      "name": "ExampleEntity",
+      "components": [
+        {
+          "type": "ScriptComponent",
+          "script": "HelloWorldScript"
+        }
+      ]
+    }
+  ]
+}
+```
+
+**Conclusion**:<br>
+Follow these steps to create and integrate new scripts into your scenes. Make sure to test each script individually to avoid errors in production.

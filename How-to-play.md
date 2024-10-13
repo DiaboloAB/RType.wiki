@@ -10,6 +10,7 @@
       - [Movements](#movements)
       - [Fire shots](#fire-shots)
   - [Bestiary](#bestiary)
+      - [Spawner](#spawner)
   - [Combat Mechanics](#combat-mechanics)
   - [Settings](#settings)
 
@@ -38,8 +39,11 @@ For a better idea of the gameplay, check out this video of the first level: [R-T
 # Bestiary
 
 In game you will encounter multiple types of enemies, you can shoot them down with your laser.
-The 3 main types of enemies are the following:
-- spawner
+In this 1.0 version of the project, there is 3 main types of enemies.
+
+### Spawner
+//rajouter image
+
 > spawn other enemies
 - flying ship
 > a flying ship that move in a predetermined pattern

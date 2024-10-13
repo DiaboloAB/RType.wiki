@@ -50,7 +50,7 @@ If you prefer not to use Conan, make sure you have the following dependency vers
 
 # Client & server launching
 
-Before starting, make sure you have successfully [built the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project). To play, a client must be connected to a server.
+Before starting, make sure you have successfully [built the project](#installation). To play, a client must be connected to a server.
 
 ## Client launching
 

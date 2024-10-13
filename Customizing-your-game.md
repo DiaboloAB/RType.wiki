@@ -130,14 +130,15 @@ apart from that case all other variables are self explanatory.
 Once you have setup your list of animation in your Json file you might want to control which animation is played at a certain time.
 That can be done inside a **Script**. The animator component has some methods under the hood for you to use.
 
-```cpp
-void PlayAnim(std::string animName)
-```
-the only method you truly need, play the animation that has the same name as the parameter you provide.  
-```cpp
-std::string getCurrentAnim()
-```
-if you want to know wich animation is currently in play, return the name of that animation.
+> ```cpp
+> void PlayAnim(std::string animName)
+> ````
+> the only method you truly need, play the animation that has the same name as the parameter you provide.  
+
+> ```cpp
+> std::string getCurrentAnim()
+> ```
+> if you want to know wich animation is currently in play, return the name of that animation.
 
 let's take a look at an example of a pratical use case:  
 

@@ -62,7 +62,7 @@ Here's a brief desciption of the most usefull components:
 - **Sprite**: the appearance of your entity
 - **CppScripts**: scripts to modify the behaviour of your entity
 
-
+***
 
 # Adding animation to an entity
 

@@ -9,7 +9,7 @@
   - [Controls](#controls)
       - [Movements](#movements)
       - [Fire shots](#fire-shots)
-  - [Enemies](#enemies)
+  - [Bestiary](#bestiary)
   - [Combat Mechanics](#combat-mechanics)
   - [Settings](#settings)
 

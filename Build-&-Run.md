@@ -190,3 +190,14 @@ Set-ExecutionPolicy -ExecutionPolicy bypass
 
 another important prerequiste is having visual studio 2022 installed with the cpp package:  
 [visual studio dl link](https://visualstudio.microsoft.com/fr/)
+
+then run these commands:  
+```
+    conan profile detect --force
+    conan install . --output-folder=build/conan --build=missing -c "tools.system.package_manager:mode=install" -c "tools.system.package_manager:sudo=true"
+    cd build
+    cmake .. -G "Visual Studio 17 2022" -DCMAKE_TOOLCHAIN_FILE="conan/conan_toolchain.cmake"
+    cmake --build . --config Release
+```
+
+

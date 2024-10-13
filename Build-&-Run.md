@@ -1,3 +1,7 @@
+Voici la version corrigée et complétée avec un sommaire détaillé et des sous-sections pour les prérequis :
+
+---
+
 <div style="text-align:center">
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
@@ -6,13 +10,33 @@
 
 # Summary
   - [Installation](#installation)
-     - [From source](#from-source)
-     - [Using the installer](#using-the-installer)
+     - [Prerequisite](#prerequisite)
+         - [Install Conan](#install-conan)
+             - [Windows](#windows)
+             - [Linux](#linux)
+         - [Install CMake](#install-cmake)
+             - [Windows](#windows-1)
+             - [Linux](#linux-1)
+         - [Install GCC or Clang](#install-gcc-or-clang)
+             - [Windows](#windows-2)
+             - [Linux](#linux-2)
+     - [Build From source](#build-from-source)
+         - [Using the provided tools](#using-the-provided-tools)
+         - [Manual dependency installation](#manual-dependency-installation)
+     - [Using the installer](#build-using-the-installer)
   - [Client & server launching](#client--server-launching)
      - [Client launching](#client-launching)
+         - [Linux](#linux-3)
+         - [Windows](#windows-3)
+         - [Optional: Specifying Host and Port](#optional-specifying-host-and-port)
      - [Server launching](#server-launching)
+         - [Linux](#linux-4)
+         - [Windows](#windows-4)
+         - [Optional: Specifying Host and Port](#optional-specifying-host-and-port-1)
+
 
 # Installation
+
 ## Prerequisite
 
 To compile this project, you’ll need the following dependencies:
@@ -22,20 +46,54 @@ To compile this project, you’ll need the following dependencies:
 
 ### Install Conan
 
-> **Note** : If you encounter any issue, see [Conan installation](https://docs.conan.io/2/installation.html)
+> **Note**: If you encounter any issue, see the official [Conan installation guide](https://docs.conan.io/2/installation.html).
 
 #### Windows
+To install Conan on Windows, follow these steps:
+1. Download the Conan installer from [Conan's official website](https://docs.conan.io/2/installation.html#install-with-the-installer).
+2. Follow the installer instructions to complete the installation.
+
 #### Linux
+To install Conan on Linux, you can use pip:
+```bash
+pip install conan
+```
+
 ### Install CMake
+
 #### Windows
+1. Download the CMake installer from [CMake’s official website](https://cmake.org/download/).
+2. Run the installer and follow the instructions.
+
 #### Linux
+Install CMake via your package manager:
+```bash
+sudo apt update
+sudo apt install cmake
+```
+
 ### Install GCC or Clang
+
 #### Windows
+For Windows, you can install GCC via **MinGW** or install Clang directly:
+1. Download MinGW from [MinGW’s official website](http://www.mingw.org/).
+2. Follow the installation instructions, and ensure you add MinGW to your PATH.
+
 #### Linux
+On most Linux distributions, you can install GCC or Clang using the package manager:
+```bash
+# For GCC
+sudo apt install gcc
+
+# For Clang
+sudo apt install clang
+```
 
 ## Build From source
 
 ### Using the provided tools
+
+To build the project using the provided tools, use the following commands:
 
 ```bash
 git clone git@github.com:DiaboloAB/RType.git
@@ -56,11 +114,10 @@ If you prefer not to use Conan, make sure you have the following dependency vers
 
 > **Note**: Download the installer from [this link](https://github.com/DiaboloAB/RType/releases) and follow the instructions for a quick installation.
 
-
 # Client & server launching
 
-First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project)<br>
-To play a client need to connect to a server.
+First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project).  
+To play, a client needs to connect to a server.
 
 ## Client Launching
 
@@ -100,11 +157,10 @@ If you would like to specify the necessary fields for launching your game on the
 .\r-type_client.exe --debug 127.0.0.1 4242
 ```
 
-
 ## Server Launching
 
-The server can be launched without specifying any arguments when run as the client. <br>
-> **Warning**: By default, the server will use 127.0.0.1 as the host and 8581 as the port, making it accessible only on a local machine.
+The server can be launched without specifying any arguments, similar to the client.  
+> **Warning**: By default, the server will use `127.0.0.1` as the host and `8581` as the port, making it accessible only on a local machine.
 
 ### Linux
 
@@ -139,3 +195,7 @@ If you want to run your server with a specific host and port, use the following 
 # Example
 .\r-type_server -p 4242 -H 127.0.0.2
 ```
+
+--- 
+
+Let me know if you need further customization!

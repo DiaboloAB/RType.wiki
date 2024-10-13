@@ -7,7 +7,7 @@
 ## Json configuration
 
 to add an animation to an entity you must add the *animator* component, let's take the example of the player:
-```
+```cpp
 {
     "Animator": [
             {

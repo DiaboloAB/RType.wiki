@@ -178,3 +178,15 @@ If you want to run your server with a specific host and port, use the following 
 # Example
 .\r-type_server -p 4242 -H 127.0.0.2
 ```
+
+
+## If you want to build on windows
+
+you may need to change the executions policy of scripts on your machine.  
+To do that you need to launch a powershell as an administrator and run this command:  
+```bash
+Set-ExecutionPolicy -ExecutionPolicy bypass
+```
+
+another important prerequiste is having visual studio 2022 installed with the cpp package:  
+[visual studio dl link](https://visualstudio.microsoft.com/fr/)

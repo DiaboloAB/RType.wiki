@@ -69,9 +69,7 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 > - **Action**: Shoot at the player.
 
 
-***
-
-## combat
+# Combat Mechanics
 
 The combat system is pretty straightforward, each entity has a health value, when two entities collide the entity with the most health will lose health equal to the total health of the weaker entity and the entity with the least health will have it's health set to 0 and will thus cease to exist.
 

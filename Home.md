@@ -10,7 +10,6 @@ In this wiki you can access informations about many topics!**
   - [Playing guide](https://github.com/DiaboloAB/RType/wiki/Playing-guide)
 
 ## Implementing your own features
-  - [Animations](https://github.com/DiaboloAB/RType/wiki/Adding-animation-to-an-entity)
   - [Game](https://github.com/DiaboloAB/RType/wiki/How-to-create-a-game-%3F)
 
 ## Project specifications

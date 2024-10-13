@@ -2,6 +2,54 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
+# Creating a prefab
+
+A pefab is a json file that represents a template for an entity.  
+
+```json
+{
+    "tag": "redShip",
+    "staticObject": true,
+    "components": {
+        "Transform": { "position": [0, 0, 0] },
+        "Hitbox": {
+            "size": [32, 32],
+            "offSet": [16, 16],
+            "isEnemy": true
+        },
+        "Health": {
+            "health": 1
+        },
+        "Animator": [
+            {
+                "name": "default",
+                "speed": 10,
+                "texture": "assets/graphics/enemy/red_ship.png",
+                "frameCount": 8,
+                "frameSize": [32, 32],
+                "scale": [2, 2],
+                "rotation": 0,
+                "loop": true
+            }
+        ],
+        "CppScripts": [
+            "RedShip"
+        ]
+    }
+}
+```
+
+- **tag**  
+represents the _"class"_ of the entity, it's the variable used to load the prefab:  
+```cpp
+    mobs::Entity loadPrefab(const std::string &prefabName, GameContext &gameContext);
+```  
+  
+- **staticObject**  
+A boolean variable to state if the entity should stay between scenes
+
+
+
 # Adding animation to an entity
 
 ## Json configuration

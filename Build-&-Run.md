@@ -199,5 +199,4 @@ then run these commands:
     cmake .. -G "Visual Studio 17 2022" -DCMAKE_TOOLCHAIN_FILE="conan/conan_toolchain.cmake"
     cmake --build . --config Release
 ```
-
-
+after that move the binary from /Release to the root of the project and have fun!

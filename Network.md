@@ -52,7 +52,7 @@ In summary, Asio was chosen for its lightweight design, support for both UDP and
 
 > **Note** : To see the global project architecture, click [here](https://drive.google.com/file/d/1Y_aq5phRnMzslVb5zKpemQD_VAKFRckF/view)
 
-
+```
 mermaid ---
 title: Network Management
 ---
@@ -86,7 +86,7 @@ flowchart TD
                    DestroyEntityPacker
                    MoveEntityPacket
                    ..."]
-
+```
 # Protocol
 
 > **Note** : Our network protocol works via UDP with a Packet system. Its overall operation and all packets are described in [RFC-53952](https://github.com/DiaboloAB/RType/blob/main/docs/rfc-53952.txt).

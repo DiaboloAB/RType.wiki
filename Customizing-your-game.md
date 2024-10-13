@@ -98,12 +98,17 @@ class AnimThrusterScript : public RType::ICppScript
 ```
 
 Here when the right arrow key is pressed:  
-`if (gameContext._runtime->getKeyDown(KeyCode::RightArrow))`  
+```cpp
+    if (gameContext._runtime->getKeyDown(KeyCode::RightArrow))
+```  
 We get the animationList out of the Animator component:  
-`AnimationList &animations = registry.get<Animator>(_entity).animations;`  
+```cpp
+    AnimationList &animations = registry.get<Animator>(_entity).animations;
+```  
 And we then play the "low" animation:  
-`animations.playAnim("low");`
-
+```cpp
+    animations.playAnim("low");
+```  
 And if the RightArrow key is released we reset the animation by calling:
 animations.playAnim("default");
 

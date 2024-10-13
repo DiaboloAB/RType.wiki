@@ -42,7 +42,9 @@ In game you will encounter multiple types of enemies, you can shoot them down wi
 In this 1.0 version of the project, there is 3 main types of enemies.
 
 ### Spawner
-//rajouter image
+
+![image](https://github.com/user-attachments/assets/18b9ba37-459e-493a-9f5f-67424086becb)
+
 
 > spawn other enemies
 - flying ship

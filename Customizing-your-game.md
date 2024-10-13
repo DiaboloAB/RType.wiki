@@ -55,6 +55,14 @@ list of components attached to the entity, each component can be used in a scirp
     transform.position = mlg::vec3(50, 100, 0): 
 ```  
 
+Here's a brief desciption of the most usefull components:
+
+- **Transform**: position of the entity in game
+- **Hitbox**: collision box of the entity
+- **Sprite**: the appearance of your entity
+- **CppScripts**: scripts to modify the behaviour of your entity
+
+
 
 # Adding animation to an entity
 

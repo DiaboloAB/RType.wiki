@@ -64,6 +64,42 @@ Here's a brief desciption of the most usefull components:
 
 ***
 
+# Creating a cppScript
+
+```cpp
+class TemplateScript : public RType::ICppScript
+{
+   public:
+    void update(mobs::Registry &registry, GameContext &gameContext) override
+    {
+        if (gameContext._runtime->getKeyDown(KeyCode::H))
+        {
+            std::cout << "Hello, World! from " << _entity << " " << counter << std::endl;
+            counter += 1;
+        }
+    }
+    void setEntity(mobs::Entity entity) override { _entity = entity; }
+
+   private:
+    mobs::Entity _entity;
+    int counter = 0;
+};
+```
+
+A script is a tool to control the behaviour of an entity through its components, it is composed of two parts:
+1. the update loop where you can trigger events
+2. the private variables that are unique to each entity, even if they uses the same script
+
+In the above example we use the `getKeyDown` event to trigger a helloWorld print along with the incremetation of a simple counter.
+
+The mandatory part for a script are those 2 lines:
+```cpp
+    void setEntity(mobs::Entity entity) override { _entity = entity; }
+    mobs::Entity _entity;
+```
+
+***
+
 # Adding animation to an entity
 
 ## Json configuration

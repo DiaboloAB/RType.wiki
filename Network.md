@@ -103,8 +103,8 @@ Since the protocol is UDP only, packet loss is possible, so the server must ensu
 ## Inside the game
 
 Here is an example communication sequence:
+![Start Game - Client - Server - Room](https://github.com/user-attachments/assets/526d87d1-eea2-4e8a-993b-0e1545d10c26)
 
-![image](https://github.com/user-attachments/assets/6c794e1b-44ad-46ff-8bac-d4d68c6d50f5)
 
 In this example, when the client starts the game, it sends an event packet (ClientEvents) to notify the server to start the game for all clients.
 

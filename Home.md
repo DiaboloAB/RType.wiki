@@ -20,4 +20,4 @@ Welcome to the RType Wiki. Here you will find all relevant information about thi
 ---
 
 If you want to learn more, see the [RType Documentation](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-RType-Documentation) or check out [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run).<br>
-Alternatively, you may want to explore the [Dimension Library Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation) or the [Holtzman Engine Documentation](https://github.com/DiaboloAB/RType/wiki/Holtzman).
+Alternatively, you may want to explore the [Dimension Library Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation) or the [Holtzman Engine Documentation](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Holtzman-Engine-Documentation).

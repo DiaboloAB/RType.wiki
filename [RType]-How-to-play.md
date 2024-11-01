@@ -115,5 +115,5 @@ Jumping into the settings guide, you can adjust multiples settings like:
 
 ---
 
-Previous page: [Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/Build-&-Run)<br>
-Next page: [Accessibility in RType](https://github.com/DiaboloAB/RType/wiki/Accessibility)
+Previous page: [Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run)<br>
+Next page: [Accessibility in RType](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)

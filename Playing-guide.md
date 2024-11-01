@@ -77,12 +77,26 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 The collide system is pretty straightforward, each entity has a health value, when two entities collide the entity with the most health will lose health equal to the total health of the weaker entity and the entity with the least health will have it's health set to 0 and will thus cease to exist.
 Here is a graphical example with a player having the same amount of hp as a [flying ship](#flying-ship):
 
-Before hitting an ennemy:
+Before hitting an ennemy:<br>
 ![image](https://github.com/user-attachments/assets/4a2f1789-b843-4def-bfd1-532f63abb8c9)
 
 
-After hitting it:
+After hitting it:<br>
 ![image](https://github.com/user-attachments/assets/b71e423d-5dc7-4bac-91e4-f3ac521bafa2)
 
 
 # Settings
+
+Jumping into the settings guide, you can adjust multiples settings like:
+- Volume:<br>
+![image](https://github.com/user-attachments/assets/21cd97a7-9bfd-47d9-8cc2-f8184459b268)
+
+- Full screen:<br>
+![image](https://github.com/user-attachments/assets/b8763cdb-3e21-45d8-b8c4-86e98402c995)
+
+> **Note:** More settings will be available in the next release.
+
+---
+
+Previous page: [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/Build-&-Run)
+Next page: [Accessibility in RType](https://github.com/DiaboloAB/RType/wiki/Accessibility)

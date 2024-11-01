@@ -80,7 +80,10 @@ After hitting it:<br>
 
 ### Charged laser
 
-> **Note:** This feature will be available in the next release.
+![image](https://github.com/user-attachments/assets/7ac21778-dd4b-4b50-ad18-5f6614f9494c)
+![image](https://github.com/user-attachments/assets/5449b4af-b070-45aa-8fe4-1f528526d08b)
+![image](https://github.com/user-attachments/assets/76cda78e-c553-40a5-9731-e6c8a8bf61d5)
+![image](https://github.com/user-attachments/assets/5952993d-42ea-4ad5-b989-b6a7cb24ddc4)
 
 ### Power-Up
 

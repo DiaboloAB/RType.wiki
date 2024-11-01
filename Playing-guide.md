@@ -7,14 +7,8 @@
 # Summary
   - [Game description](#game-description)
   - [Controls](#controls)
-      - [Movements](#movements)
-      - [Fire shots](#fire-shots)
   - [Bestiary](#bestiary)
-      - [Spawner](#spawner)
-      - [Flying ship](#flying-ship)
-      - [Turret](#turret)
   - [Combat Mechanics](#combat-mechanics)
-      - [Collides](#collides)
   - [Settings](#settings)
 
 # Game description
@@ -84,6 +78,13 @@ Before hitting an ennemy:<br>
 After hitting it:<br>
 ![image](https://github.com/user-attachments/assets/b71e423d-5dc7-4bac-91e4-f3ac521bafa2)
 
+### Charged laser
+
+> **Note:** This feature will be available in the next release.
+
+### Power-Up
+
+> **Note:** This feature will be available in the next release.
 
 # Settings
 

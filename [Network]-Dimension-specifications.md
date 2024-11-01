@@ -16,3 +16,8 @@
 > This part mention which lib we chose for data transfer & why
 # Architecture
 > This part global architecture of network library
+
+---
+
+Previous page: [Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)<br>
+Next page: []()

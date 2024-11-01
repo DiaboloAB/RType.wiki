@@ -1,0 +1,1 @@
+This project was developed by the **l'Equipe Dev** team.

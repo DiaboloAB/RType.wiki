@@ -7,7 +7,7 @@ In the RType documentation, you will find all the information about the RType pr
 This includes the following topics:
 - [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run)
 - [How to Play](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-How-to-play)
-- [Accessibility in the RType Game](https://github.com/DiaboloAB/RType/wiki/Accessibility)
+- [Accessibility in the RType Game](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)
 
 ---
 

@@ -54,3 +54,8 @@ To cater to players with dyslexia or low vision:
 # Conclusion
 
 By incorporating these accessibility features in the RType, we can ensure that the game is enjoyable and accessible to a wide variety of players. Accessibility isn't just a feature, it's an essential part of inclusive game design that allows everyone to experience the joy of playing, regardless of their physical, sensory, or cognitive abilities.
+
+---
+
+Previous page: [How to play](https://github.com/DiaboloAB/RType/wiki/Playing-guide)<br>
+Next page: [[Network] Dimension Library](https://github.com/DiaboloAB/RType/wiki/Dimension)

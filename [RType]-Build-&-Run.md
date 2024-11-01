@@ -203,3 +203,8 @@ then run these commands:
     cmake --build . --config Release
 ```
 after that move the binary from /Release to the root of the project and have fun!
+
+---
+
+Previous page: [RType Documentation](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-RType-Documentation)<br>
+Next page: [How to play](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-How-to-play) 

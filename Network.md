@@ -107,13 +107,10 @@ Since the protocol is UDP only, packet loss is possible, so the server must ensu
 Here is an example communication sequence:
 ![Start Game - Client - Server - Room](https://github.com/user-attachments/assets/526d87d1-eea2-4e8a-993b-0e1545d10c26)
 
-
-In this example, when the client starts the game, it sends an event packet (ClientEvents) to notify the server to start the game for all clients.
+In this example, both client1 and client2 join the same room. When one of the clients initiates a request to start the game, it sends a ClientEvent to the server. In response, the server sends an UpdatePacket to each client in the room, redirecting their endpoints to the room's endpoint. This redirection enables direct communication between the room and its clients, which offloads the main server's queue, reduces potential bottlenecks, and improves the distribution and efficiency of communications across the system.
 
 > **Note**: All in-game content on the client side is managed by events sent to the server, allowing for custom events to be added for additional content.
 
 At the start of the game, the server sends packets to create various entities (players, monsters, bullets, etc.) to the clients (CreateEntity) so that each client can display the game content.
-
-> **Note**: Packets considered essential and requiring acknowledgment are the HiClient, CreateEntity, and DestroyEntity packets.
 
 Once the game is set up for all clients, the server triggers the events it receives (e.g., player movement in this example) and performs the necessary actions (sending a MoveEntity packet to update the player's position on all clients).

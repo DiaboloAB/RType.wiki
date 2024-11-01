@@ -79,11 +79,25 @@ After hitting it:<br>
 ![image](https://github.com/user-attachments/assets/b71e423d-5dc7-4bac-91e4-f3ac521bafa2)
 
 ### Charged laser
-
+As a simple laser shot only deals 1 damage to enemies, it can be very tough to kill an enemy with a large amount of health.
+To handle this, the player has the ability to shoot charged shots.<br>
+By holding the shoot key, the player will initiate an animation to load their shot.<br>
+ 
 ![image](https://github.com/user-attachments/assets/7ac21778-dd4b-4b50-ad18-5f6614f9494c)
-![image](https://github.com/user-attachments/assets/5449b4af-b070-45aa-8fe4-1f528526d08b)
+<br>*Player animation of charging a shot*
+
+<br>Once fully charged, the shot remains charged until the shoot key is pressed again.
+
 ![image](https://github.com/user-attachments/assets/76cda78e-c553-40a5-9731-e6c8a8bf61d5)
+<br>*Fully charged shot*
+
+<br>The charge can be interrupted by releasing the key before the shot is fully charged, but this will result in a less powerful attack.
+
+![image](https://github.com/user-attachments/assets/5449b4af-b070-45aa-8fe4-1f528526d08b)
+<br>*Interrupted charge*
+
 ![image](https://github.com/user-attachments/assets/5952993d-42ea-4ad5-b989-b6a7cb24ddc4)
+<br>*Fully charged shot*
 
 ### Power-Up
 

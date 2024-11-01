@@ -2,8 +2,7 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
-**In this section, you’ll find all the information about the game details and gameplay.**
-
+# How to play
 # Summary
   - [Game description](#game-description)
   - [Controls](#controls)

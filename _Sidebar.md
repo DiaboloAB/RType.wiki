@@ -2,6 +2,6 @@
 - [RType documentation](https://github.com/DiaboloAB/RType/wiki/RType)
    - [Build & Run](https://github.com/DiaboloAB/RType/wiki/Build-&-Run)
    - [How to play](https://github.com/DiaboloAB/RType/wiki/Playing-guide)
-   - [Accessibility](https://github.com/DiaboloAB/RType/wiki/Accessibility)
+   - [Accessibility](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)
 - [[Network] Dimension Library](https://github.com/DiaboloAB/RType/wiki/Dimension)
 - [[Engine] Holtzman Engine](https://github.com/DiaboloAB/RType/wiki/Holtzman)

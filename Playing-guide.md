@@ -85,7 +85,7 @@ By holding the shoot key, the player will initiate an animation to load their sh
 ![image](https://github.com/user-attachments/assets/7ac21778-dd4b-4b50-ad18-5f6614f9494c)
 <br>*Player animation of charging a shot*
 
-<br>Once fully charged, the shot remains charged until the shoot key is pressed again.
+<br>Once fully charged, the shot remains charged until the shoot key is released.
 
 ![image](https://github.com/user-attachments/assets/76cda78e-c553-40a5-9731-e6c8a8bf61d5)
 <br>*Fully charged shot*

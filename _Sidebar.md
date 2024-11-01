@@ -1,5 +1,5 @@
 - [Home](https://github.com/DiaboloAB/RType/wiki)
-- [RType documentation](https://github.com/DiaboloAB/RType/wiki/RType)
+- [RType documentation](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-RType-Documentation)
    - [Build & Run](https://github.com/DiaboloAB/RType/wiki/Build-&-Run)
    - [How to play](https://github.com/DiaboloAB/RType/wiki/Playing-guide)
    - [Accessibility](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)

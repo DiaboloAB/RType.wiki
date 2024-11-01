@@ -98,6 +98,8 @@ If you prefer not to use Conan, make sure you have the following dependency vers
 
 > **Note**: Download the installer from [this link](https://github.com/DiaboloAB/RType/releases) and follow the instructions for a quick installation.
 
+***
+
 # Client & server launching
 
 First, see: [Build the project](https://github.com/DiaboloAB/RType/wiki/Building-the-project).  

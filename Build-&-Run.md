@@ -81,7 +81,8 @@ To build the project using the provided tools, use the following commands:
 ```bash
 git clone git@github.com:DiaboloAB/RType.git
 cd RType
-./tools.sh build  # or windows_build if you are on Windows
+./tools.sh build  # if you are on linux
+./build.bat       # if you are on windows
 ```
 
 ### Manual dependency installation

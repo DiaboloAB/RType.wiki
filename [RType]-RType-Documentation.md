@@ -5,10 +5,10 @@
 # RType Documentation
 In the RType documentation, you will find all the information about the RType project and game from a general perspective.<br>
 This includes the following topics:
-- [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/Build-&-Run)
+- [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run)
 - [How to Play](https://github.com/DiaboloAB/RType/wiki/Playing-guide)
 - [Accessibility in the RType Game](https://github.com/DiaboloAB/RType/wiki/Accessibility)
 
 ---
 
-For the next page, see: [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/Build-&-Run).<br>
+For the next page, see: [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run).<br>

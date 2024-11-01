@@ -37,7 +37,7 @@ For a better idea of the gameplay, check out this video of the first level: [R-T
 ### Fire shots
 
 - Classic shot: space-bar  
-- Charged shot: old space-
+- Charged shot: old space-bar
 
 # Bestiary
 
@@ -59,7 +59,7 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 
 > #### Specs
 > - **HP**: 1
-> - **Action**: Move in a predetermined pattern.
+> - **Action**: Move in a predetermined pattern when shooting at the player.
 
 ### Turret
 
@@ -67,7 +67,7 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 
 > #### Specs
 > - **HP**: 1
-> - **Action**: Shoot at the player.
+> - **Action**: Shoot at the player without moving.
 
 
 # Combat Mechanics

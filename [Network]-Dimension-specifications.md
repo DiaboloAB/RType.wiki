@@ -20,4 +20,4 @@
 ---
 
 Previous page: [Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)<br>
-Next page: []()
+Next page: [Protocol](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Protocol)

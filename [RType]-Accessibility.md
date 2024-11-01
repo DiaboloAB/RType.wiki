@@ -58,4 +58,4 @@ By incorporating these accessibility features in the RType, we can ensure that t
 ---
 
 Previous page: [How to play](https://github.com/DiaboloAB/RType/wiki/Playing-guide)<br>
-Next page: [[Network] Dimension Library](https://github.com/DiaboloAB/RType/wiki/Dimension)
+Next page: [[Network] Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)

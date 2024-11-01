@@ -11,4 +11,5 @@ This includes the following topics:
 
 ---
 
-For the next page, see: [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run).<br>
+Previous Page: [Home](https://github.com/DiaboloAB/RType/wiki)<br>
+Next Page: [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run).<br>

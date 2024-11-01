@@ -2,18 +2,22 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
-**Welcome to the RType wiki! <br>
-In this wiki you can access informations about many topics!**
+# RType Wiki
+Welcome to the RType Wiki. Here you will find all relevant information about this third-year EPITECH project developed by:
 
-## General use
-  - [Build & run the project](https://github.com/DiaboloAB/RType/wiki/Build-&-Run)
-  - [Playing guide](https://github.com/DiaboloAB/RType/wiki/Playing-guide)
+<table>
+    <tbody>
+        <tr>
+            <td align="center"><a href="https://github.com/mlargeot"><img src="https://avatars.githubusercontent.com/u/114756247?v=4?s=100" width="100px;" alt="mlargeot"/><br /><sub><b>mlargeot</b></sub></a><br /></td>
+            <td align="center"><a href="https://github.com/MaxenceLgt"><img src="https://avatars.githubusercontent.com/u/114743051?v=4?s=100" width="100px;" alt="MaxenceLgt"/><br /><sub><b>MaxenceLgt</b></sub></a><br /></td>
+            <td align="center"><a href="https://github.com/DiaboloAB"><img src="https://avatars.githubusercontent.com/u/109909203?v=4?s=100" width="100px;" alt="DiaboloAB"/><br /><sub><b>DiaboloAB</b></sub></a><br /></td>
+            <td align="center"><a href="https://github.com/Raphael-Mabille"><img src="https://avatars.githubusercontent.com/u/114739950?v=4?s=100" width="100px;" alt="Raphael-Mabille"/><br /><sub><b>Raphael-Mabille</b></sub></a><br /></td>
+            <td align="center"><a href="https://github.com/MrMarmotte"><img src="https://avatars.githubusercontent.com/u/114657171?v=4?s=100" width="100px;" alt="MrMarmotte"/><br /><sub><b>MrMarmotte</b></sub></a><br /></td>
+        </tr>
+    </tbody>
+</table>
 
-## Implementing your own features
-  - [Game](https://github.com/DiaboloAB/RType/wiki/How-to-create-a-game-%3F)
-  - [Customizing your game](https://github.com/DiaboloAB/RType/wiki/Customizing-your-game)
+---
 
-## Project specifications
-  - [Scripting](https://github.com/DiaboloAB/RType/wiki/Introduction-to-Lua-Scripting-and-JSON-Parsing-in-Our-Game-Engine)
-  - [Network](https://github.com/DiaboloAB/RType/wiki/Network)
-  - [Graphic](https://github.com/DiaboloAB/RType/wiki/RenderSystemSFML-Documentation)
+If you want to learn more, see the [RType Documentation](https://github.com/DiaboloAB/RType/wiki/RType) or check out [How to Build & Run the Project](https://github.com/DiaboloAB/RType/wiki/Build-&-Run).<br>
+Alternatively, you may want to explore the [Dimension Library Documentation](https://github.com/DiaboloAB/RType/wiki/Dimension) or the [Holtzman Engine Documentation](https://github.com/DiaboloAB/RType/wiki/Holtzman).

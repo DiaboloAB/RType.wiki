@@ -17,5 +17,5 @@
 > sequence diagram + explication 
 ---
 
-Previous page: [Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)<br>
+Previous page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)<br>
 Next page: []()

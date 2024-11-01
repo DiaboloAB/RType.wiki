@@ -5,4 +5,5 @@
    - [Accessibility](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)
 - [[Network] Dimension Library](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)
    - [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)
+   - [Protocol](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Protocol)
 - [[Engine] Holtzman Engine](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Holtzman-Engine-Documentation)

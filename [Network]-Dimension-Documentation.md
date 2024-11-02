@@ -12,4 +12,4 @@ This includes the following topics:
 ---
 
 Previous page: [Accessibility](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)<br>
-Next page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications).<br>
+Next page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)<br>

@@ -13,7 +13,7 @@
 
 ![image](https://github.com/user-attachments/assets/ad5f8fc8-9939-4cd2-bd5c-99b8e78caf6d)
 
-The **Dimension** library is a UDP network library developed by [mlargeot](https://github.com/mlargeot) and [MaxenceLgt](https://github.com/MaxenceLgt). Initially designed for the RType project, this library is built to be generic and modular, allowing it to integrate network communication with a game engine as an external component.
+The **Dimension** library is a UDP network library developed by [mlargeot](https://github.com/mlargeot) and [MaxenceLgt](https://github.com/MaxenceLgt). Initially designed for the RType project, this library is built to be generic and modular, allowing it to integrate network communication with a game engine as an external component and by using scripts.
 
 Dimension operates using packet transfers, with packets that can be created and modified as needed. The library also provides a default list of packets to streamline development. Additionally, it supports Room management, enabling multiple game instances (multi-instance) within the same game environment. It provides essential features for server-client communication, including:
 

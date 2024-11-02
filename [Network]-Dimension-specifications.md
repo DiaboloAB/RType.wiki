@@ -97,7 +97,6 @@ flowchart TD
             AdiosServer
             Ping
             ...]
-
 ```
 
 > **TODO:** Explain more details about Packets // Communication // Id's

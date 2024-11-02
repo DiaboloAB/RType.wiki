@@ -103,7 +103,77 @@ flowchart TD
 
 In an ECS (Entity Component System), entity IDs may not necessarily be shared between the server and client, as the client might have graphical entities that the server does not manage.
 
-To address this, network IDs can be implemented. The IdFactory facilitates the creation and assignment of these network IDs, ensuring proper management across the network. 
+To address this, network IDs can be implemented. The **IdFactory** facilitates the creation and assignment of these network IDs, ensuring proper management across the network. 
+
+### Packet
+
+#### PacketManager
+
+#### PacketFactory
+
+#### APacket
+
+APacket is the abstract containing each packet common methods & attributes.
+All packet must inherit from APacket to be implemented and used correctly
+
+APacket structure:
+
+```cpp
+/**********************************************************************************
+ *  Project: Dimension Network
+ *  Description: Networking Game Library
+ *  Author: Morgan LARGEOT, Maxence LARGEOT
+ *  Create Time: 2024-10-17
+ *  Location: Rennes
+ **********************************************************************************/
+
+#pragma once
+
+#include <chrono>
+#include <cstdint>
+#include <cstring>
+#include <exception>
+#include <string>
+#include <vector>
+
+namespace dimension
+{
+class APacket
+{
+   public:
+    APacket(uint8_t type);
+    APacket(std::vector<char> &buffer);
+    virtual ~APacket() = default;
+
+    static uint32_t getPacketSizeFromBuffer(std::vector<char> &buffer);
+    static uint8_t getPacketTypeFromBuffer(std::vector<char> &buffer);
+
+   public:
+    std::vector<char> serialize() const;
+    std::vector<char> serializeHeader() const;
+
+    virtual std::vector<char> serializeData() const = 0;
+
+   public:
+    uint32_t getPacketSize() const;
+    uint8_t getPacketType() const;
+    uint64_t getPacketTimeStamp() const;
+    uint32_t getHeaderSize() const;
+
+   protected:
+    uint32_t _packetSize;
+    uint8_t _packetType;
+    uint64_t _packetTimeStamp;
+    uint16_t _packetDataSize;
+};
+}  // namespace dimension
+```
+
+#### Basics
+
+Basics directory contains all default packet provided by the Dimension library. 
+
+### Endpoint
 
 ---
 

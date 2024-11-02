@@ -9,7 +9,9 @@
 
 # Introduction
 
-![image](https://github.com/user-attachments/assets/ad5f8fc8-9939-4cd2-bd5c-99b8e78caf6d)
+<div style="text-align:center">
+  <img src="https://github.com/user-attachments/assets/6c8ee8eb-a57f-47ca-9ec9-9de66a9b8fc6" width="400" alt="logo"/>
+</div>
 
 Building on the packet choices discussed in the previous section, this page explains how to create new features like packets within the Dimension library. By defining custom packets for example, developers can introduce new game features and expand the library’s functionality to suit unique project requirements.
 

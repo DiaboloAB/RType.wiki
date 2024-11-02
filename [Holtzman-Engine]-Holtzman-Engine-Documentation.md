@@ -5,7 +5,7 @@
 # Holtzman Engine Documentation
 In the Holtzman Engine documentation, you will find all the information about the engine and its features.<br>
 This includes the following topics:
-- [Graphic]()
+- [Graphic](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Graphic)
 - [Network]()
 - [Scripting]()
 

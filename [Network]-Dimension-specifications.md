@@ -112,6 +112,24 @@ To address this, network IDs can be implemented. The **IdFactory** facilitates t
 
 #### PacketManager
 
+Here's a concise summary for the **PacketManager**:
+
+---
+
+### PacketManager
+
+The **PacketManager** is responsible for creating and managing different packet types, each derived from `APacket`, in the Dimension library. By utilizing both empty and deserialized packet instantiation, it enables efficient and flexible packet management for networking.
+
+**Key Features**
+
+1. **Packet Registration**: Using `registerPacket`, new packet types are registered and assigned unique type IDs. This enables the factory to dynamically instantiate the right packet type when needed, with strict checks ensuring each type derives from `APacket`.
+
+2. **Packet Creation for Sending**: `createPacketToSend` creates an empty instance of a specified packet type. This method supports data preparation before transmission by dynamically retrieving the packet type through its type index.
+
+3. **Deserialization of Packets**: `createPacketFromBuffer` takes a serialized buffer, extracts the packet type, and instantiates the correct packet by calling the appropriate constructor. Exception handling ensures robustness, with errors raised for incomplete or malformed data.
+
+4. **Type Management**: `getIndexFromType` and `getTypeFromIndex` manage the mapping between packet types and indices, enabling easy packet identification and validation across different packet classes.
+
 #### PacketFactory
 
 The **PacketFactory** is a core class in the Dimension library, designed to centrally create and manage various packet types using a **Factory pattern**. This enables dynamic creation of packets, whether empty or initialized from received data buffers.

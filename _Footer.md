@@ -1,1 +1,1 @@
-This project was developed by the **MarmotteurInc** team.
+This project was developed and documented by the **MarmotteurInc** team.

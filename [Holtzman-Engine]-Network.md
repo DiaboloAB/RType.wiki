@@ -8,5 +8,5 @@
 
 ---
 
-Previous page: [Graphic]()
-Next page: []()
+Previous page: [Graphic](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Graphic)
+Next page: [Accessibility]()

@@ -114,6 +114,20 @@ To address this, network IDs can be implemented. The **IdFactory** facilitates t
 
 #### PacketFactory
 
+The **PacketFactory** is a core class in the Dimension library, designed to centrally create and manage various packet types using a **Factory pattern**. This enables dynamic creation of packets, whether empty or initialized from received data buffers.
+
+**Key Features**
+
+1. **Packet Creation from Buffer**: `createPacketFromBuffer` converts a serialized buffer into a usable packet, with exception handling for invalid data.
+
+2. **Creation of Empty Packets**: `createEmptyPacket` generates packet instances ready to be sent, without initial data.
+
+3. **Packet Type Management**: Methods `getIndexFromType` and `getTypeFromIndex` allow mapping of packet types, simplifying identification and management.
+
+**Packet Registration**
+
+Upon initialization, `PacketFactory` registers various packet types (`HiServer`, `CreateEntity`, etc.) with the `PacketManager`, making each type immediately accessible without further changes.
+
 #### APacket
 
 APacket is the abstract containing each packet common methods & attributes.
@@ -166,7 +180,7 @@ class APacket
 
 #### Basics
 
-Basics directory contains all default packet provided by the Dimension library. 
+Basics directory contains all default packet provided by the Dimension library inheriting from APacket. 
 
 ### Endpoint
 

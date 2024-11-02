@@ -112,12 +112,6 @@ To address this, network IDs can be implemented. The **IdFactory** facilitates t
 
 #### PacketManager
 
-Here's a concise summary for the **PacketManager**:
-
----
-
-### PacketManager
-
 The **PacketManager** is responsible for creating and managing different packet types, each derived from `APacket`, in the Dimension library. By utilizing both empty and deserialized packet instantiation, it enables efficient and flexible packet management for networking.
 
 **Key Features**

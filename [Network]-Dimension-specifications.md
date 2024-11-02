@@ -100,6 +100,8 @@ flowchart TD
 
 ```
 
+> **TODO:** Explain more details about Packets // Communication // Id's
+
 ---
 
 Previous page: [Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)<br>

@@ -11,6 +11,8 @@
 
 # Introduction
 
+![image](https://github.com/user-attachments/assets/ad5f8fc8-9939-4cd2-bd5c-99b8e78caf6d)
+
 The **Dimension** library is a UDP network library developed by [mlargeot](https://github.com/mlargeot) and [MaxenceLgt](https://github.com/MaxenceLgt). Initially designed for the RType project, this library is built to be generic and modular, allowing it to integrate network communication with a game engine as an external component.
 
 Dimension operates using packet transfers, with packets that can be created and modified as needed. The library also provides a default list of packets to streamline development. Additionally, it supports Room management, enabling multiple game instances (multi-instance) within the same game environment. It provides essential features for server-client communication, including:
@@ -38,7 +40,7 @@ While UDP doesn’t provide built-in delivery guarantees, applications that requ
 
 ### Conclusion
 
-By using UDP as the core protocol, this network library maximizes the speed of data exchanges in real-time applications while offering the potential for targeted reliability mechanisms, such as acknowledgments, to offset UDP’s limitations. This combination makes the library ideal for scenarios where performance is paramount while providing the flexibility to meet the unique needs of real-time gaming and other applications.
+By using UDP as the core protocol, this network library maximizes the speed of data exchanges in real-time applications while offering the potential for targeted reliability mechanisms, such as acknowledgments, to offset UDP’s limitations. This combination makes the library ideal for scenarios where performance is paramount while providing the flexibility to meet the unique needs of real-time gaming and other applications.<br><br>
 
 # Network library
 
@@ -66,7 +68,7 @@ In our library, network communication between the server and client is a crucial
 While Boost.Asio is feature-rich, Asio provides the exact functionality needed for this project without the additional weight of the entire Boost library. Asio’s leaner structure allows us to focus on optimizing our network code for the specific needs of a multiplayer gaming environment, particularly when UDP is mandated.
 
 ### Conclusion
-In summary, Asio was chosen for its lightweight design, support for both UDP and TCP, and ability to meet our project's cross-platform requirements. We will proceed with UDP as the primary protocol, carefully evaluating and justifying any potential inclusion of TCP based on specific project needs.
+In summary, Asio was chosen for its lightweight design, support for both UDP and TCP, and ability to meet our project's cross-platform requirements. We will proceed with UDP as the primary protocol, carefully evaluating and justifying any potential inclusion of TCP based on specific project needs.<br><br>
 
 # Architecture
 
@@ -77,6 +79,16 @@ title: Network Architecture
 flowchart TD
     A[dimension] --> B[endpoint]
     A --> C[packet]
+    A --> D[IdFactory.cpp IdFactory.hpp]
+    B --> E[IEndpoint.hpp]
+    E --> F[AEndpoint.cpp AEndpoint.hpp]
+    F --> G[client]
+    F --> H[server]
+    F --> I[room]
+    G --> J[Client.cpp Client.hpp]
+    H --> K[AServer.cpp AServer.hpp]
+    I --> L[Room.cpp Room.hpp]
+
 ```
 
 ---

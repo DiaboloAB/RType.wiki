@@ -12,4 +12,4 @@ This includes the following topics:
 ---
 
 Previous page: [Feature Implementation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Feature-Implementation)<br>
-Next page: []().<br>
+Next page: [Graphic](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Graphic)<br>

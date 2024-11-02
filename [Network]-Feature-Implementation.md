@@ -46,7 +46,28 @@ class HelloWorld : public dimension::APacket
 }  // namespace dimension
 ```
 
+Each `.cpp` packet file contains at least this structure:
 
+```cpp
+#include "HelloWorld.hpp"
+
+namespace dimension
+{
+HelloWorld::HellowWorld(uint8_t type) : APacket(type) { this->_packetDataSize = 0; }
+
+HelloWorld::HelloWorld(std::vector<char> &buffer) : APacket(buffer) {}
+
+HelloWorld::~HelloWorld(){};
+
+std::vector<char> HelloWorld::serializeData() const
+{
+    std::vector<char> buffer;
+    return buffer;
+}
+}  // namespace dimension
+```
+
+> **Note**: If you want to add custom data, take a look at more complex packets like **CreateEntity** to see how they're implemented.
 
 ---
 

@@ -3,7 +3,7 @@
 </div>
 
 # RType Documentation
-In the Dimension documentation, you will find all the information about the Dimension network library.<br>
+In the Dimension documentation, you will find all the informations about the Dimension network library.<br>
 This includes the following topics:
 - [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)
 - [Protocol](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Protocol)

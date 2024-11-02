@@ -107,6 +107,8 @@ PacketFactory::~PacketFactory() {}
 }  // namespace dimension
 ```
 
+You can now use your packet into your project.
+
 ---
 
 Previous page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)  

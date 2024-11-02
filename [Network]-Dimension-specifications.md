@@ -196,6 +196,11 @@ Basics directory contains all default packet provided by the Dimension library i
 
 ### Endpoint
 
+All the communication between server, client & rooms is handled in the endpoint directory.
+Since the way to communicate using asio library is the same for the 3 parts, AEndpoint which inherit from IEndpoint interface, define the common methods like `send` to send packets, `receive` to receive packets & ``.
+
+
+
 ---
 
 Previous page: [Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)<br>

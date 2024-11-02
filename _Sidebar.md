@@ -3,7 +3,7 @@
    - [Build & Run](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run)
    - [How to play](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-How-to-play)
    - [Accessibility](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)
-- [[Network] Dimension Library](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)
+- [[Network] Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)
    - [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)
    - [Protocol](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Protocol)
    - [Feature Implementation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Feature-Implementation)

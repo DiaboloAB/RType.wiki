@@ -69,7 +69,64 @@ While Boost.Asio is feature-rich, Asio provides the exact functionality needed f
 In summary, Asio was chosen for its lightweight design, support for both UDP and TCP, and ability to meet our project's cross-platform requirements. We will proceed with UDP as the primary protocol, carefully evaluating and justifying any potential inclusion of TCP based on specific project needs.
 
 # Architecture
-> This part global architecture of network library
+
+```mermaid
+---
+title: Network Management
+---
+flowchart TD
+    A[Client / Server] -->|Create Packet| C[APacket]
+    A --> |Get endpoint| B[Endpoint]
+    B --> D[serialize & SendNewData]
+    D --> |Insert if packet needs validation| F(Validation Queue)
+    C --> D
+    D --> |Packet Transmission| E[ReceiveData]
+    E --> |Deserialize & insert| G(ReceiveQueue)
+    G --> |Get & pop| H[NetworkSystem]
+    H --> PacketValidationHandler
+    PacketValidationHandler --> |Erase validated packet| F
+    H --> |Update game depending on packet| Handlers["CreateEntityHandler\nDestroyEntityHandler\nUpdateEntityHandler\nMoveEntityHandler\nPingHandler\nHiServerHandler\nHiClientHandler"]
+    H --> |Server only| ClientEventHandler
+    ClientEventHandler --> |Manage Client Event| NetworkEventHandler
+    NetworkEventHandler --> Events["MoveUpEvent\nMoveDownEvent\nMoveRightEvent\nMoveLeftEvent\nStopMoveUpEvent\n..."]
+    C --> Packets["CreateEntityPacket\nDestroyEntityPacket\nMoveEntityPacket\n..."]
+    
+    %% Project Structure
+    subgraph Project_Structure
+        direction TB
+        dimension["dimension"] 
+        dimension --> cmake[CMakeLists.txt]
+        dimension --> src[src]
+        src --> dimension_src["dimension"]
+        dimension_src --> IdFactory["IdFactory.cpp\nIdFactory.hpp"]
+        dimension_src --> Logger["Logger.hpp"]
+        dimension_src --> endpoint["endpoint"]
+        endpoint --> AEndpoint["AEndpoint.cpp\nAEndpoint.hpp"]
+        endpoint --> IEndpoint["IEndpoint.hpp"]
+        endpoint --> ResendTimer["ResendTimer.hpp"]
+        endpoint --> client["client"]
+        client --> Client["Client.cpp\nClient.hpp"]
+        endpoint --> room["room"]
+        room --> Room["Room.cpp\nRoom.hpp"]
+        endpoint --> server["server"]
+        server --> AServer["AServer.cpp\nAServer.hpp"]
+        dimension_src --> packet["packet"]
+        packet --> APacket["APacket.cpp\nAPacket.hpp"]
+        packet --> PacketFactory["PacketFactory.cpp\nPacketFactory.hpp"]
+        packet --> PacketManager["PacketManager.cpp\nPacketManager.hpp"]
+        packet --> basics["basics"]
+        basics --> AdiosServer["AdiosServer.cpp\nAdiosServer.hpp"]
+        basics --> ClientEvent["ClientEvent.cpp\nClientEvent.hpp"]
+        basics --> ClientEventType["ClientEventType.hpp"]
+        basics --> CreateEntity["CreateEntity.cpp\nCreateEntity.hpp"]
+        basics --> DestroyEntity["DestroyEntity.cpp\nDestroyEntity.hpp"]
+        basics --> HiClient["HiClient.cpp\nHiClient.hpp"]
+        basics --> HiServer["HiServer.cpp\nHiServer.hpp"]
+        basics --> MoveEntity["MoveEntity.cpp\nMoveEntity.hpp"]
+        basics --> PacketValidation["PacketValidation.cpp\nPacketValidation.hpp"]
+        basics --> Ping["Ping.cpp\nPing.hpp"]
+        basics --> UpdateEntity["UpdateEntity.cpp\nUpdateEntity.hpp"]
+```
 
 ---
 

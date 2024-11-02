@@ -9,6 +9,8 @@
 
 # Introduction
 
+![image](https://github.com/user-attachments/assets/ad5f8fc8-9939-4cd2-bd5c-99b8e78caf6d)
+
 Building on the packet choices discussed in the previous section, this page explains how to create new features like packets within the Dimension library. By defining custom packets for example, developers can introduce new game features and expand the library’s functionality to suit unique project requirements.
 
 This guide covers the steps to implement and integrate features, maintaining compatibility with Dimension’s modular, game-agnostic structure.

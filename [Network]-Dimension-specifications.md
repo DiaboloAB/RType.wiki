@@ -11,7 +11,10 @@
 
 # Introduction
 
-![image](https://github.com/user-attachments/assets/ad5f8fc8-9939-4cd2-bd5c-99b8e78caf6d)
+
+<div style="text-align:center">
+  <img src="https://github.com/user-attachments/assets/6c8ee8eb-a57f-47ca-9ec9-9de66a9b8fc6" width="400" alt="logo"/>
+</div>
 
 The **Dimension** library is a UDP network library developed by [mlargeot](https://github.com/mlargeot) and [MaxenceLgt](https://github.com/MaxenceLgt). Initially designed for the RType project, this library is built to be generic and modular, allowing it to integrate network communication with a game engine as an external component and by using scripts.
 

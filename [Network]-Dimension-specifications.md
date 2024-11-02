@@ -196,10 +196,32 @@ Basics directory contains all default packet provided by the Dimension library i
 
 ### Endpoint
 
-All the communication between server, client & rooms is handled in the endpoint directory.
-Since the way to communicate using asio library is the same for the 3 parts, AEndpoint which inherit from IEndpoint interface, define the common methods like `send` to send packets, `receive` to receive packets & ``.
+The `Endpoint` directory contains the main components handling network communication between the **server**, **client**, and **rooms**. These components share a common communication structure, managed through `AEndpoint`, which inherits from the `IEndpoint` interface. This abstract base class centralizes essential network operations, such as sending and receiving packets, to ensure a consistent approach across different endpoints.
 
+#### Key Features
 
+1. **Packet Transmission (`send`)**:  
+   The `send` method is responsible for transmitting packets to a specified endpoint. 
+   - Packets are serialized before transmission, with error handling for any serialization issues.
+   - If the packet is new, it’s added to a validation list to enable retries in case of delivery failure.
+   - Asynchronous sending via ASIO allows non-blocking operations, with error logging for any issues encountered during transmission.
+
+2. **Packet Reception (`receive`)**:  
+   The `receive` method listens for incoming data, managing asynchronous data retrieval.
+   - On packet reception, `handleDataReceived` processes the data, identifying its type and determining the correct handling.
+   - Received packets are pushed into a queue, allowing further processing by other components.
+
+3. **Packet Handling (`handleDataReceived`)**:  
+   When data arrives, it’s deserialized into a packet object through the `PacketFactory`.
+   - Packet validation packets (e.g., acknowledgments) are processed directly by `deleteFromValidationList` to update the validation status.
+   - Other packets are enqueued for handling, with their types logged for monitoring purposes.
+
+4. **Validation List and Resending Mechanism**:
+   - The `resendValidationList` method retries sending packets in the validation list if they haven’t been acknowledged within a specified timeframe.
+   - This ensures reliable packet delivery by resending any packet that has not received confirmation.
+
+5. **Packet Queue Management**:
+   - The `popReceiveQueue` and `getRcvQueue` methods allow other parts of the program to access and manage received packets, ensuring efficient processing of incoming data.
 
 ---
 

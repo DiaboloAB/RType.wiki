@@ -74,20 +74,29 @@ In summary, Asio was chosen for its lightweight design, support for both UDP and
 
 ```mermaid
 ---
-title: Network Architecture
+title: Dimension Architecture
 ---
 flowchart TD
     A[dimension] --> B[endpoint]
     A --> C[packet]
-    A --> D[IdFactory.cpp IdFactory.hpp]
+    A --> D[IdFactory.cpp//hpp]
     B --> E[IEndpoint.hpp]
-    E --> F[AEndpoint.cpp AEndpoint.hpp]
+    E --> F[AEndpoint.cpp//hpp]
     F --> G[client]
     F --> H[server]
     F --> I[room]
-    G --> J[Client.cpp Client.hpp]
-    H --> K[AServer.cpp AServer.hpp]
-    I --> L[Room.cpp Room.hpp]
+    G --> J[Client.cpp//hpp]
+    H --> K[AServer.cpp//hpp]
+    I --> L[Room.cpp//hpp]
+    C --> M[PacketFactory.cpp//hpp]
+    C --> N[PacketManager.cpp//hpp]
+    C --> O[APacket.cpp//hpp]
+    O --> P[basics]
+    P --> Q[HiServer
+            HiClient
+            AdiosServer
+            Ping
+            ...]
 
 ```
 

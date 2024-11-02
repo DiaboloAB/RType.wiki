@@ -69,6 +69,42 @@ std::vector<char> HelloWorld::serializeData() const
 
 > **Note**: If you want to add custom data, take a look at more complex packets like **CreateEntity** to see how they're implemented.
 
+### Register your packet
+
+To complete the creation of your packet, you need to register it to the packet factory.<br>
+To do it so, you have to include your packet into `engine/libs/dimension/src/dimension/packet/PacketFactory.hpp`:
+
+```cpp
+#pragma once
+
+...
+#include "HelloWorld.hpp"
+
+namespace dimension
+{
+class PacketFactory
+{
+   ...
+};
+}  // namespace dimension
+```
+
+Then register your packet into `engine/libs/dimension/src/dimension/packet/PacketFactory.cpp`:
+```cpp
+#include "PacketFactory.hpp"
+
+namespace dimension
+{
+PacketFactory::PacketFactory()
+{
+    ...
+    this->_packetManager.registerPacket<HelloWorld>();
+}
+
+PacketFactory::~PacketFactory() {}
+}  // namespace dimension
+```
+
 ---
 
 Previous page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)  

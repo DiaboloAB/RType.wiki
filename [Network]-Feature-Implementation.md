@@ -112,4 +112,4 @@ You can now use your packet into your project.
 ---
 
 Previous page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)  
-Next page: [Holtzman Engine Documentation](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Holtzman-Engine-Documentation)
+Next page: [[Engine] Holtzman Engine Documentation](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Holtzman-Engine-Documentation)

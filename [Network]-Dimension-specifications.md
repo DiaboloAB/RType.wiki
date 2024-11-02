@@ -99,7 +99,11 @@ flowchart TD
             ...]
 ```
 
-> **TODO:** Explain more details about Packets // Communication // Id's
+### IdFactory
+
+In an ECS (Entity Component System), entity IDs may not necessarily be shared between the server and client, as the client might have graphical entities that the server does not manage.
+
+To address this, network IDs can be implemented. The IdFactory facilitates the creation and assignment of these network IDs, ensuring proper management across the network. 
 
 ---
 

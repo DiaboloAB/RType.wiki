@@ -36,16 +36,17 @@ Except for certain packets like **Ping** and **HiServer**—which are intended f
 This validation process is integrated into the Dimension library, so developers do not need to implement their own validation checks at the application level. This built-in feature allows the library to maintain network robustness without requiring additional work from the user.
 
 ## Communication Examples
-Here is an example connection sequence.<br>
+Here is an example connection sequence to establish connection between server & client.<br>
 
 ![image](https://github.com/user-attachments/assets/9ad4050e-9b9c-4901-820b-86c826f4ce82)
 
 As soon as the client knows the server's host and port, it sends a connection attempt packet (HiServer) to the server. Once the server receives this packet, it registers the client and sends a confirmation packet (HiClient) in return. If this packet is not received, the client retries the connection (The client is considered as timed out after 4s without establishing a connection).<br>
-Since the protocol is UDP only, packet loss is possible, so the server must ensure that the client has received the connection packet. To do this, acknowledgment packets (PacketValidation) are implemented. The server only finalizes the connection once the HiClient packet acknowledgment is received.
+
+<br>Since the protocol is UDP only, packet loss is possible, so the server must ensure that the client has received the connection packet. To do this, acknowledgment packets (PacketValidation) are implemented. The server only finalizes the connection once the HiClient packet acknowledgment is received.
 
 ## Inside the game
 
-Here is an example communication sequence:
+Here is an example communication sequence of the protocol based on RType game.
 ![Start Game - Client - Server - Room](https://github.com/user-attachments/assets/526d87d1-eea2-4e8a-993b-0e1545d10c26)
 
 In this example, both client1 and client2 join the same room. When one of the clients initiates a request to start the game, it sends a ClientEvent to the server. In response, the server sends an UpdatePacket to each client in the room, redirecting their endpoints to the room's endpoint. This redirection enables direct communication between the room and its clients, which offloads the main server's queue, reduces potential bottlenecks, and improves the distribution and efficiency of communications across the system.

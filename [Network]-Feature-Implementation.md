@@ -3,18 +3,52 @@
 </div>
 
 # Feature Implementation
-
-
-
 # Summary
 - [Introduction](#introduction)
-- [Packet creation](#packet-creation)
+- [Packet Creation](#packet-creation)
 
 # Introduction
-# Packet creation
-## Create packet file
+
+Building on the packet choices discussed in the previous section, this page explains how to create new features like packets within the Dimension library. By defining custom packets for example, developers can introduce new game features and expand the library’s functionality to suit unique project requirements.
+
+This guide covers the steps to implement and integrate features, maintaining compatibility with Dimension’s modular, game-agnostic structure.
+
+# Packet Creation
+
+> **Note:** All the steps explanations take place into RType directory. Feel free to move the Dimension library directory in your personal workspace.
+
+### Create Packet File
+In the directory `engine/libs/dimension/src/dimension/packet/basics`, you have to create your `.cpp`, `.hpp` packet file (Example: `HelloWorld.cpp` & `HelloWorld.hpp`)
+
+### Packet file content
+
+Each `.hpp` packet file contains at least this structure:
+
+```cpp
+#pragma once
+#include "APacket.hpp"
+
+namespace dimension
+{
+class HelloWorld : public dimension::APacket
+{
+   public:
+    HelloWorld(uint8_t type);
+
+    //Construct new object with serialized data by deserializing them.
+    HelloWorld(std::vector<char> &buffer);
+    ~HelloWorld();
+
+   public:
+    // Serialize class data to binary to make it sendable.
+    std::vector<char> serializeData() const 
+};
+}  // namespace dimension
+```
+
+
 
 ---
 
-Previous page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)<br>
+Previous page: [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)  
 Next page: [Holtzman Engine Documentation](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Holtzman-Engine-Documentation)

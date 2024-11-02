@@ -2,7 +2,7 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
-# Specifications
+# Protocol
 # Summary
 - [Introduction](#introduction)
 - [Security](#security)
@@ -10,7 +10,9 @@
 
 
 # Introduction
-> Mention of rfc doc + ...
+
+Dimension library has its own RFC Protocol (using UDP) for packet based communication between server/rooms & client excluding all implemented features, see [rfc-53952.txt](https://github.com/DiaboloAB/RType/blob/main/docs/rfc-53952.txt).
+
 # Security
 > This part mention Security details about
 # Communication examples

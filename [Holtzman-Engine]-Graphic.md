@@ -86,12 +86,43 @@ void RenderSystemSFML::pollEvents() {
 
 - **System Architecture**:<br> The RenderSystemSFML serves as a system in the ECS framework, working alongside other systems like physics or collision handling to provide a seamless game experience.
 
-# **Challenges and Solutions**
+# **System Optimization Overview**
 
-During development, several challenges arose that required specific solutions:
+In our project, we have implemented an efficient resource management system that leverages caching and ID mapping to optimize the use and reusability of graphical and audio assets. This ensures that resources are loaded once, cached, and easily accessed without redundant loading, reducing the overall memory footprint and improving performance. Below, we detail the structure and functionality of our optimization approach.
 
-- **Performance Optimization**:<br> Loading large textures caused initial slowdowns. A caching system using std::map was implemented to store already loaded textures, reducing load times significantly.
+**Resource Caches and Management Structures**
 
-- **Compilation Issues with CMake**:<br> Issues related to conan_toolchain.cmake and Unix Makefiles were resolved by ensuring proper dependency installation and adjusting build settings.
+The system use ```std::unordered_map``` and ```std::map``` data structures to store and manage resources. Each type of resource has its own cache, identified by unique integer IDs. The use of ```std::shared_ptr``` ensures proper memory management and avoids duplication of resources.
 
-- **Memory Management**:<br> Using std::unique_ptr for textures and sounds ensured automatic cleanup, preventing memory leaks and improving overall stability.
+**Key data structures include:**
+
+* ```std::unordered_map<int, std::shared_ptr<sf::Sprite>> _spriteCache```: Stores sprites associated with their unique integer IDs.
+* ```std::unordered_map<int, std::shared_ptr<sf::Music>> _musics```: Holds music resources indexed by IDs.
+* ```std::unordered_map<int, std::shared_ptr<sf::SoundBuffer>> _sounds```: Manages sound buffers by their IDs.
+* ```std::unordered_map<int, std::shared_ptr<sf::Shader>> _shaders```: Contains shader programs linked to unique IDs.
+* ```std::unordered_map<int, std::shared_ptr<sf::Font>> _fonts```: Caches font resources indexed by IDs.
+
+In addition, we maintain a cache of textures indexed by their file paths:
+* ```std::unordered_map<std::string, std::shared_ptr<sf::Texture>> _textures```
+
+*Resource lookup and ID mapping:*
+
+* We use ```std::map<std::string, int>``` structures (e.g., ```_musicCache```, ```_soundCache```, ```_fontCache```, ```_shaderCache```) to map resource file paths to their corresponding IDs, facilitating quick access and preventing duplicate loads.
+
+*ID counters:*
+
+* Integer counters such as ```_nextSpriteId```, ```_nextShaderId```, ```_nextFontId```, ```_nextMusicId```, and ```_nextSoundId``` ensure each resource receives a unique identifier when added to the cache.
+
+# **Flexibility and External Compilation**
+
+Our program is designed to be flexible and can be compiled with different graphics libraries, enhancing its adaptability to various environments and user needs. For example:
+
+* *SFML (Simple and Fast Multimedia Library)*: An alternative library that can be used for cross-platform development, allowing for similar functionality but with a different API.
+
+This approach ensures that our codebase can adapt to different performance requirements and platform specifications by substituting SFML with SDL or other libraries as needed. The abstraction layer within our project is designed to seamlessly switch between these libraries without extensive code modifications, making the system versatile and maintainable.
+
+*Advantages of the System*
+
+* *Improved Performance*: By caching assets, the system avoids repeated loading, reducing latency and enhancing real-time performance.
+* *Improved Performance*: By caching assets, the system avoids repeated loading, reducing latency and enhancing real-time performance.
+* *Improved Performance*: By caching assets, the system avoids repeated loading, reducing latency and enhancing real-time performance.

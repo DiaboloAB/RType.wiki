@@ -53,15 +53,22 @@ The RenderSystemSFML is tightly integrated with the Entity-Component-System (ECS
 ```C 
 void RenderSystemSFML::drawSprite(const std::string& spriteName, mlg::vec2 position)
 {
-    auto it = _sprites.find(spriteName);
-    if (it != _sprites.end())
+    auto it = _spriteCache.find(spriteId);
+    if (it != _spriteCache.end())
     {
-        it->second.setPosition(position.x, position.y);
-        _window.draw(it->second);
+        it->second->setPosition(position.x, position.y);
+        if (_activeShader)
+        {
+            _window.draw(*it->second, _activeShader);
+        }
+        else
+        {
+            _window.draw(*it->second);
+        }
     }
     else
     {
-        std::cerr << "Erreur : sprite non trouvé (" << spriteName << ")" << std::endl;
+        std::cerr << "SFMLRenderSystem: Error drawing sprite: " << spriteId << std::endl;
     }
 }
 ```

@@ -11,6 +11,7 @@
     - [Audio](#audio)
     - [Visual](#visual)
     - [Cognitive](#cognitive)
+- [Actually done](#actually-done)
 
 # Introduction
 
@@ -62,6 +63,10 @@ For players with cognitive disabilities such as ADHD, dyslexia, or memory impair
 **Implementation Suggestions:**
 - Offer built-in systems for adjusting game difficulty based on player preferences.
 - Provide a set of accessible fonts that developers can use directly in their games for players with dyslexia or similar conditions.
+
+# Actually done
+
+[x] - KeyBinds Mapping
 
 ---
 

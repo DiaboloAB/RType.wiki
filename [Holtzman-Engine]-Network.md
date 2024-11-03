@@ -42,6 +42,8 @@ Together, these optimizations help ensure reliable gameplay with minimal packet 
 
 # Latency management
 
+Latency within the game engine is handled uniquely. To ensure consistency in received packets, all packets are accepted as long as the sender’s latency is below 600 milliseconds. Clients have visibility of the average latency for packet transmission to the room and vice versa. To determine the average latency, a ping packet is sent, recording both a creation timestamp and a reception timestamp. When received, the server or client sets the reception timestamp to return it if it is still set to 0, or calculates the endpoint latency with the following calculation: current timestamp - creation timestamp. This form of latency calculation is called bidirectional ping calculation. The primary advantage of this method is that it relies solely on the initial clock, as system clocks may vary between two machines.
+
 Ouais
 ---
 

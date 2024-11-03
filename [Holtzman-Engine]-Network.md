@@ -33,10 +33,16 @@ However, in our development process, we aimed to **minimize the number of packet
 During development, we implemented two main strategies to minimize packet transmissions:
 
 1. **Sending a single packet per action**  
-   For example, in player movement, the client sends an event packet to initiate the movement action and starts displaying it on its end immediately. The server then responds with an acknowledgment (ACK) and performs the action on its side as well. When the player stops moving, the client sends another event packet to stop the movement on the server. The server then calculates any necessary corrections to "rollback" the client to the accurate position. This approach underscores the importance of ACKs for all packets except for pings.
+
+For example, in player movement, the client sends an event packet to initiate the movement action and starts displaying it on its end immediately. The server then responds with an acknowledgment (ACK) and performs the action on its side as well. When the player stops moving, the client sends another event packet to stop the movement on the server. The server then calculates any necessary corrections to "rollback" the client to the accurate position. This approach underscores the importance of ACKs for all packets except for pings.
+
+Here is an illustration based on movement example:
+![image](https://github.com/user-attachments/assets/a1d218da-0342-4850-9994-bb32239c127f)
+
 
 2. **Establishing a minimum delay between pings**  
-   To avoid unnecessary network traffic, we set a delay of 50ms between each ping call, ensuring a balance between connection stability checks and network efficiency. 
+
+To avoid unnecessary network traffic, we set a delay of 50ms between each ping call, ensuring a balance between connection stability checks and network efficiency. 
 
 Together, these optimizations help ensure reliable gameplay with minimal packet usage, supporting efficient scaling for multiple clients.
 

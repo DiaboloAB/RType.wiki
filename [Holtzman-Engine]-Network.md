@@ -16,6 +16,17 @@
 This section details the role of the network within the engine, covering its integration with the ECS (Entity-Component-System) as well as the choices made to manage communication and data processing. It also explains how network features are integrated into the engine through scripts, systems, and components.
 
 # ECS Integration
+```c++
+struct NetworkRoom
+{
+    std::shared_ptr<dimension::Room> room = nullptr;
+    dimension::PacketFactory factory;
+    dimension::IdFactory idFactory;
+
+    NetworkRoom() {}
+    static constexpr const char* name = "NetworkRoom";
+};
+```
 
 # Packet Frequency
 ## Challenge

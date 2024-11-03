@@ -84,6 +84,13 @@ On the client you have to specify host and port of the server before clicking on
 
 ![image](https://github.com/user-attachments/assets/f8279b93-1f55-491b-a71d-cd0b9f0cd932)
 
+Once connected you have to create a lobby using the `Find Game` button:<br>
+![image](https://github.com/user-attachments/assets/1ab7da2f-4406-457a-8223-dcf6c8f56065)
+> **Note:** Since the first client create a room, other client doing this process on the same server will join the first client room as long as there is an empty slot to join. Else they will create a new room.
+
+Now you juste have to press `[S]` key on your keyboard to launch the game.
+
+> **Note:** Join based on room code will be added in the next release.
 
 # Controls
 

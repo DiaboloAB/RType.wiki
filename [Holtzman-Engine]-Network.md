@@ -39,8 +39,7 @@ During development, we implemented two main strategies to minimize packet transm
    To avoid unnecessary network traffic, we set a delay of 50ms between each ping call, ensuring a balance between connection stability checks and network efficiency. 
 
 Together, these optimizations help ensure reliable gameplay with minimal packet usage, supporting efficient scaling for multiple clients.
-
-#ee
+ee
 ---
 
 Previous page: [Graphic](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Graphic)<br>

@@ -111,16 +111,7 @@ Now you juste have to press `[S]` key on your keyboard to launch the game.
 # Bestiary
 
 In game you will encounter multiple types of enemies, you can shoot them down with your laser.
-In this 1.0 version of the project, there is 3 main types of enemies.
-
-### Spawner
-
-![image](https://github.com/user-attachments/assets/18b9ba37-459e-493a-9f5f-67424086becb)
-
-> #### Specs
-> - **HP**: 3
-> - **Action**: Spawn other ennemies.
-
+In this 1.0 version of the project, there is 1 main types of enemies.
 
 ### Flying ship
 
@@ -129,15 +120,6 @@ In this 1.0 version of the project, there is 3 main types of enemies.
 > #### Specs
 > - **HP**: 1
 > - **Action**: Move in a predetermined pattern when shooting at the player.
-
-### Turret
-
-![image](https://github.com/user-attachments/assets/5a50fc66-9426-4f67-9ba6-39202905c8c3)
-
-> #### Specs
-> - **HP**: 1
-> - **Action**: Shoot at the player without moving.
-
 
 # Combat Mechanics
 

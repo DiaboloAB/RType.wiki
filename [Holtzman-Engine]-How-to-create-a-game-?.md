@@ -27,7 +27,7 @@ The JSON format enables the game engine to dynamically create and manage entitie
 
 In a team, multiple people can work on different aspects of the game: <br>
 
-- **Developers** write and optimize C++ scripts.
+- **Developers** write and optimize Lua scripts.
 
 - **Designers** can modify the JSON file to adjust visual elements, animations, or game parameters (such as health or hitbox sizes) without needing to touch the codebase.
 
@@ -37,104 +37,60 @@ In summary, using JSON for defining game entities along with C++ scripts for beh
 
 ```
 {
-  "entities": [
-    {
-      "tag": "bullet",
-      "staticObject": false,
-      "components": {
-        "Transform": { "position": [150, 100, 0] },
-        "Hitbox": {
-          "size": [16, 8],
-          "offSet": [0, 0],
-          "isEnemy": false
-        },
-        "Health": { "health": 1 },
-        "Animator": [
-          {
-            "name": "default",
-            "speed": 1,
-            "texture": "assets/graphics/player/bullet.png",
-            "frameCount": 1,
-            "frameSize": [16, 8],
-            "scale": [1, 1],
-            "rotation": 0,
-            "loop": true
-          }
-        ],
-        "CppScripts": [
-          "MoveBullet",
-          "CollisionCheck"
-        ]
-      }
+  "tag": "player",
+  "staticObject": true,
+  "CppScripts": [
+    "MovePlayer",
+    "AnimPlayer",
+    "PlayerShoot"
+  ],
+  "components": {
+    "Transform": {
+      "position": [100, 100, 0],
+      "scale": [2, 2, 0],
+      "rotation": [0, 0, 0]
     },
-    {
-      "tag": "enemy",
-      "staticObject": false,
-      "components": {
-        "Transform": { "position": [1200, 400, 0] },
-        "Hitbox": {
-          "size": [64, 64],
-          "offSet": [0, 0],
-          "isEnemy": true
-        },
-        "Health": { "health": 2 },
-        "Animator": [
-          {
-            "name": "default",
-            "speed": 1,
-            "texture": "assets/graphics/enemy/enemy_idle.png",
-            "frameCount": 2,
-            "frameSize": [64, 64],
-            "scale": [1, 1],
-            "rotation": 0,
-            "loop": true
-          },
-          {
-            "name": "damaged",
-            "speed": 1,
-            "texture": "assets/graphics/enemy/enemy_damaged.png",
-            "frameCount": 1,
-            "frameSize": [64, 64],
-            "scale": [1, 1],
-            "rotation": 0,
-            "loop": false
-          }
-        ],
-        "CppScripts": [
-          "MoveEnemy",
-          "EnemyAttack"
-        ]
-      }
+    "NetworkData": {
+      "id" : 0,
+      "authority" : "client"
     },
-    {
-      "tag": "power_up",
-      "staticObject": false,
-      "components": {
-        "Transform": { "position": [800, 200, 0] },
-        "Hitbox": {
-          "size": [32, 32],
-          "offSet": [0, 0],
-          "isEnemy": false
+    "Collider": {
+      "size": [32, 16, 0],
+      "offset": [0, 0, 0],
+      "isTrigger": false,
+      "layerMask": "enemy"
+    },
+    "Animator": {
+      "animations": [
+        {
+          "name": "default",
+          "speed": 1,
+          "texture": "graphics/player/ship/idle.png",
+          "frameCount": 1,
+          "frameSize": [32, 16, 0],
+          "loop": true
         },
-        "Animator": [
-          {
-            "name": "default",
-            "speed": 1,
-            "texture": "assets/graphics/power_up/power_up_idle.png",
-            "frameCount": 1,
-            "frameSize": [32, 32],
-            "scale": [1, 1],
-            "rotation": 0,
-            "loop": true
-          }
-        ],
-        "CppScripts": [
-          "PowerUpEffect"
-        ]
-      }
+        {
+          "name": "down",
+          "speed": 1,
+          "texture": "graphics/player/ship/down.png",
+          "frameCount": 1,
+          "frameSize": [32, 16, 0],
+          "loop": false
+        },
+        {
+          "name": "up",
+          "speed": 1,
+          "texture": "graphics/player/ship/up.png",
+          "frameCount": 1,
+          "frameSize": [32, 16, 0],
+          "loop": false
+        }
+      ]
     }
-  ]
+  }
 }
+
 ```
 
 ## **Explanation of exemple Entities**<br>

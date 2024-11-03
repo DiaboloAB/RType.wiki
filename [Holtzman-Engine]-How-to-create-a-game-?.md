@@ -8,6 +8,7 @@
 - [Example](#example)
 - [Detailed Explanation of the JSON Script](#detailed-explanation-of-the-json-script)
 - [Summary](#summary)
+- [Adding Scripts to the R-Type Project](#adding-scripts-to-the-r-type-project)
 
 # **introduction**
 
@@ -212,5 +213,97 @@ This JSON script defines an entity called **player**. It specifies various compo
 
 ## Summary
 This JSON script configures a player entity in the game with scripts and components that handle movement, animation, shooting, and collision detection. This structure allows for a modular approach, making it easier to adjust and extend the entity's functionality without altering the game engine's source code.
+
+## **Adding Scripts to the R-Type Project**
+
+To add scripts to the R-Type project, it is essential to modify the `SCRIPTLIST_H` file and place the script files in the appropriate folder. Here is how to proceed:
+
+### 1. Structure of the `SCRIPTLIST_H` File
+
+The `SCRIPTLIST_H` file is used to declare and list all the scripts used by the project. It includes the headers of the script files and defines a macro containing the list of script types.
+
+#### Example of the Existing Structure:
+
+```cpp
+/**********************************************************************************
+ * Project: RType
+ * Description: A GAME ENGINE THAT ROARS!
+ * Author: Alexis BOITEL, Raphael MABILLE, Morgan LARGEOT, Maxence LARGEOT, Arthur DORIEL
+ * Date, Location: 2024, Rennes
+ **********************************************************************************/
+
+#ifndef SCRIPTLIST_H
+#define SCRIPTLIST_H
+
+#include "common/cppScripts/Ally.hpp"
+#include "common/cppScripts/AnimLaserCharge.hpp"
+#include "common/cppScripts/AnimPlayer.hpp"
+#include "common/cppScripts/AnimThruster.hpp"
+#include "common/cppScripts/BigHeadRobot.hpp"
+#include "common/cppScripts/Bullet.hpp"
+#include "common/cppScripts/Explosion.hpp"
+#include "common/cppScripts/GameManager.hpp"
+#include "common/cppScripts/GameState.hpp"
+#include "common/cppScripts/HelloWorld.hpp"
+#include "common/cppScripts/Menu.hpp"
+#include "common/cppScripts/MoveLaser.hpp"
+#include "common/cppScripts/MovePlayer.hpp"
+#include "common/cppScripts/PlayerShoot.hpp"
+#include "common/cppScripts/RedShip.hpp"
+#include "common/cppScripts/Terrain.hpp"
+#include "common/network/cppScripts/ClientRedirect.hpp"
+#include "common/network/cppScripts/ComServer.hpp"
+#include "common/network/cppScripts/RoomRedirect.hpp"
+
+#define SCRIPT_TYPES                                                                           \
+    ComServer, HelloWorld, AnimLaserCharge, MovePlayer, PlayerShoot, AnimPlayer, AnimThruster, \
+        MoveLaser, Bullet, RedShip, GameManager, Terrain, Menu, ClientRedirect, RoomRedirect,  \
+        BigHeadRobot, Ally, Explosion, GameState
+
+#endif  // SCRIPTLIST_H
 ```
+
+### 2. Adding a New Script
+
+1. **Create the Script File**: Place your script file in the `cppscript` folder. For example, if you create a script named `NewScript.hpp`, ensure it is located in `common/cppScripts/`.
+
+2. **Include the Script File**: Add an `#include` line in the `SCRIPTLIST_H` file to include your script.
+
+   ```cpp
+   #include "common/cppScripts/NewScript.hpp"
+   ```
+
+3. **Add the Script to the ****`SCRIPT_TYPES`**** Macro**: Add your script's name to the `SCRIPT_TYPES` macro so that it is recognized by the project.
+
+   ```cpp
+   #define SCRIPT_TYPES \
+       ComServer, HelloWorld, AnimLaserCharge, MovePlayer, PlayerShoot, AnimPlayer, AnimThruster, \
+       MoveLaser, Bullet, RedShip, GameManager, Terrain, Menu, ClientRedirect, RoomRedirect, \
+       BigHeadRobot, Ally, Explosion, GameState, NewScript
+   ```
+
+### 3. Best Practices
+
+- **Consistent Naming**: Use descriptive names for your script files to facilitate identification.
+- **Proper Placement**: Ensure script files are placed in the `common/cppScripts/` folder or another appropriate folder according to the project structure.
+- **Documentation Updates**: Document each added script to maintain project clarity.
+
+### 4. Example of Adding a Script
+
+**Added Script**: `NewScript.hpp`
+
+- **Include in ****`SCRIPTLIST_H`**:
+  ```cpp
+  #include "common/cppScripts/NewScript.hpp"
+  ```
+- **Add to ****`SCRIPT_TYPES`**:
+  ```cpp
+  #define SCRIPT_TYPES \
+      ComServer, HelloWorld, AnimLaserCharge, MovePlayer, PlayerShoot, AnimPlayer, AnimThruster, \
+      MoveLaser, Bullet, RedShip, GameManager, Terrain, Menu, ClientRedirect, RoomRedirect, \
+      BigHeadRobot, Ally, Explosion, GameState, NewScript
+  ```
+
+By following these steps, you can easily add new scripts to the R-Type project and ensure their correct integration.
+
 

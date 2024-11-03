@@ -20,23 +20,20 @@ The RenderSystemSFML handles resources like textures, sprites, and audio through
 - **Loading Textures**:<br> Textures are loaded from files and stored in a std::map for quick access during rendering.
 
 ```C 
-bool RenderSystemSFML::loadTexture(const std::string& textureName, const std::string& filePath)
+std::shared_ptr<sf::Texture> RenderSystemSFML::loadTexture(const std::string& filePath)
 {
-    try
+    if (_textures.find(filePath) != _textures.end())
     {
-        auto texture = std::make_unique<sf::Texture>();
-        if (!texture->loadFromFile(filePath))
-        {
-            throw std::runtime_error("Erreur lors du chargement de la texture : " + filePath);
-        }
-        _textures[textureName] = std::move(texture);
-        return true;
+        return _textures[filePath];
     }
-    catch (const std::exception& e)
+    auto texture = std::make_shared<sf::Texture>();
+    if (!texture->loadFromFile(filePath))
     {
-        std::cerr << "Erreur : " << e.what() << std::endl;
-        return false;
+        std::cerr << "SFMLRenderSystem: Error loading texture: " << filePath << std::endl;
+        return nullptr;
     }
+    _textures[filePath] = texture;
+    return texture;
 }
 ```
 

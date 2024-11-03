@@ -64,7 +64,7 @@ An enhancement to this system could involve incorporating advanced time synchron
 
 ### Sources to explore
 
-- [Latency Management in Unity](https://unity.com/how-to/manage-network-latency)
+- [How to deal with network Latency (by Unity)](https://unity.com/how-to/manage-network-latency)
 - [Latency Management inside online games](https://www.youtube.com/live/aYX5TXMArTs?si=HwSVLIrmHCXZuJgz)
 
 And more...

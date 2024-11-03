@@ -5,13 +5,19 @@
 # Network into Holtzman Engine
 # Summary
 - [Introduction](#introduction)
+- [ECS Integration](#ecs-integration)
 - [Packet Frequency](#packet-frequency)
 - [Latency Management](#latency-management)
-- [ECS Integration](#ecs-integration)
 - [Features Implementation](#features-implementation)
 
 
 # Introduction
+
+This section details the role of the network within the engine, covering its integration with the ECS (Entity-Component-System) as well as the choices made to manage communication and data processing. It also explains how network features are integrated into the engine through scripts, systems, and components.
+
+# ECS Integration
+
+
 
 
 ---

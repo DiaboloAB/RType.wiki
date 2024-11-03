@@ -28,6 +28,20 @@ struct NetworkRoom
 };
 ```
 
+```
+class ComServer : public RType::ICppScript
+{
+   public:
+    void update(mobs::Registry &registry, GameContext &gameContext) override
+    {
+        ...
+    }
+    static constexpr const char *name = "ComServer";
+
+   private:
+};
+```
+
 # Packet Frequency
 ## Challenge
 

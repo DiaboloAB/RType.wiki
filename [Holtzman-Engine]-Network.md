@@ -28,7 +28,7 @@ struct NetworkRoom
 };
 ```
 
-```
+```c++
 class ComServer : public RType::ICppScript
 {
    public:

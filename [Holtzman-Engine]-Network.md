@@ -62,7 +62,12 @@ This approach has the advantage of relying solely on the originating clock, as s
 
 An enhancement to this system could involve incorporating advanced time synchronization protocols, such as **Network Time Protocol (NTP)** or **Precision Time Protocol (PTP)**. These protocols could help align the server and client clocks more precisely, especially useful in high-stress network environments where accurate timing is essential. By reducing time discrepancies across systems, this approach would further improve the accuracy of latency measurements, leading to a more consistent and smooth gameplay experience.
 
+### Sources to explore
 
+- [Latency Management in Unity](https://unity.com/how-to/manage-network-latency)
+- [Latency Management inside online games](https://www.youtube.com/live/aYX5TXMArTs?si=HwSVLIrmHCXZuJgz)
+
+And more...
 
 ---
 

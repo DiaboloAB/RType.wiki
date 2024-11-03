@@ -3,6 +3,7 @@
    - [Build & Run](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Build-&-Run)
    - [How to play](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-How-to-play)
    - [Accessibility](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-Accessibility)
+   - [How to create a game ?](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-How-to-create-a-game-%3F)
 - [[Network] Dimension Documentation](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-Documentation)
    - [Specifications](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Dimension-specifications)
    - [Protocol](https://github.com/DiaboloAB/RType/wiki/%5BNetwork%5D-Protocol)

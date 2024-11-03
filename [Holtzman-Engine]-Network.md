@@ -32,9 +32,9 @@ However, in our development process, we aimed to **minimize the number of packet
 
 During development, we implemented two main strategies to minimize packet transmissions:
 
-1. **Sending a single packet per action**  
+1. **Sending a single packet per action**
 
-For example, in player movement, the client sends an event packet to initiate the movement action and starts displaying it on its end immediately. The server then responds with an acknowledgment (ACK) and performs the action on its side as well. When the player stops moving, the client sends another event packet to stop the movement on the server. The server then calculates any necessary corrections to "rollback" the client to the accurate position. This approach underscores the importance of ACKs for all packets except for pings.
+For example, in player movement, the client first sends an event packet to the server to request starting the movement. The client only begins displaying the movement on its side once it receives an acknowledgment (ACK) with an Update packet from the server, confirming that the action is also being performed on the server. When the player stops moving, the client sends another event packet to stop the movement on the server’s side. The server then processes the stop event and calculates any necessary corrections to "rollback" the client’s position if needed. This approach emphasizes the importance of ACKs for all packets except for pings, ensuring synchronized actions between client and server.
 
 Here is an illustration based on movement example:
 ![image](https://github.com/user-attachments/assets/a1d218da-0342-4850-9994-bb32239c127f)

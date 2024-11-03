@@ -52,7 +52,6 @@ Latency within the game engine is handled in a unique way. To ensure consistency
 
 An enhancement to this system could involve adopting advanced bidirectional time synchronization protocols, such as the Network Time Protocol (NTP) or Precision Time Protocol (PTP). These protocols could improve time alignment between the server and clients, making latency calculations even more accurate, especially in high-stress network environments. By minimizing time discrepancies across systems, these methods would ensure greater accuracy in latency measurements and enhance the overall consistency of gameplay.
 
-Ouais
 ---
 
 Previous page: [Graphic](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Graphic)<br>

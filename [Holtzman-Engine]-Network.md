@@ -17,7 +17,7 @@ This section details the role of the network within the engine, covering its int
 
 The network integration within the Holtzman Engine uses a combination of **systems**, **scripts**, and **components** to establish seamless communication between clients and servers. The Dimension library enables networking capabilities in the engine through carefully structured ECS (Entity-Component-System) elements:
 
-1. **Network Components**: Components, like `NetworkRoom`, provide core network functionality and resources needed by systems and scripts. For instance, `NetworkRoom` stores network resources such as room instances, packet factories, and ID management.
+1. **Network Components**: Components, like `NetworkRoom`, provide core network functionality and resources needed by systems and scripts. For instance, `NetworkRoom` stores network resources such as room instances, packet factories, and ID management from Dimension network library.
 
 Here is a example of a network component in the ECS:
 

@@ -7,7 +7,6 @@
 - [Why SFML?](#Why SFML?)
 - [Resource Management](#Resource Management)
 - [Integration with ECS](#Integration with ECS)
-- [Integration with ECS](#Integration with ECS)
 
 # **Introduction**
 The RenderSystemSFML is a custom rendering system for the RType game, utilizing the SFML library for graphics, sound, and user input. It manages the game window, renders sprites and text, handles user interactions like keyboard and mouse events, and manages audio playback.

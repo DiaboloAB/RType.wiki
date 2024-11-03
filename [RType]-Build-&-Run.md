@@ -71,38 +71,66 @@ sudo apt install gcc
 # For Clang
 sudo apt install clang
 ```
+# Building the Project
 
-Building the Project
-Prerequisites
-CMake (3.10+)
-Conan (1.36+)
-Building on Linux
-Open a terminal and navigate to your project directory.
+## Prerequisites
+
+- **CMake** (3.10+)
+- **Conan** (1.36+)
+
+## Building on Linux
+
+1. Open a terminal and navigate to your project directory.
+```bash
 cd path\to\your\project
-Create a build directory:
+```
+2. Create a build directory:
+```bash
 mkdir build && cd build
-Install dependencies:
+```
+3. Install dependencies:
+```bash
 conan install .. --output-folder=build/conan --build=missing
-Configure with CMake:
+```
+4. Configure with CMake:
+```bash
 cmake .. -DCMAKE_TOOLCHAIN_FILE=conan/conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release
-Build the project:
+```
+5. Build the project:
+```bash
 cmake --build .
-Building on Windows
-Open a terminal and navigate to your project directory.
+```
+
+
+## Building on Windows
+
+1. Open a terminal and navigate to your project directory.
+```cmd
 cd path\to\your\project
-Create a build directory:
+```
+2. Create a build directory:
+```cmd
 mkdir build && cd build
-Install dependencies:
+```
+3. Install dependencies:
+```cmd
 conan install .. --output-folder=build\conan --build=missing
-Configure with CMake:
+```
+4. Configure with CMake:
+```cmd
 cmake .. -DCMAKE_TOOLCHAIN_FILE=conan\conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release
-Build the project
+```
+5. Build the project
+```cmd
 cmake --build . --config Release
-Customization
+```
+
+## Customization
+
 To build with SDL, use:
-
+```bash
 conan install .. -o graphics=SDL --output-folder=build/conan --build=missing
-
+```
 
 ### Manual dependency installation
 

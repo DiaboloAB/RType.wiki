@@ -47,11 +47,20 @@ To avoid unnecessary network traffic, we set a delay of 50ms between each ping c
 Together, these optimizations help ensure reliable gameplay with minimal packet usage, supporting efficient scaling for multiple clients.
 
 # Latency management
+Latency within the game engine is managed carefully to maintain consistency in packet transmission and reception. All packets are accepted as long as the sender's latency is under 600 milliseconds. Clients are regularly updated on the average latency for packet transmission to and from the room.
 
-Latency within the game engine is handled in a unique way. To ensure consistency in received packets, all packets are accepted as long as the sender’s latency is below 600 milliseconds. Clients are aware of the average latency for packet transmission to the room and vice versa. To determine this average latency, a ping packet is sent with both a creation timestamp and a reception timestamp. When the packet is received, the server or client sets the reception timestamp to send it back if it is still set to 0, or calculates the endpoint latency using the following formula: current timestamp - creation timestamp. This method of latency calculation, known as bidirectional ping calculation, has the advantage of relying solely on the starting clock, as system clocks can vary between different machines.
+To determine this average latency, the system uses a **bidirectional ping calculation**:
 
-An enhancement to this system could involve adopting advanced bidirectional time synchronization protocols, such as the Network Time Protocol (NTP) or Precision Time Protocol (PTP). These protocols could improve time alignment between the server and clients, making latency calculations even more accurate, especially in high-stress network environments. By minimizing time discrepancies across systems, these methods would ensure greater accuracy in latency measurements and enhance the overall consistency of gameplay.
+1. A ping packet is sent with both a creation timestamp and a reception timestamp.
+2. When the server or client receives this packet, it checks if the reception timestamp is set to `0`. If it is, the receiving endpoint updates the timestamp and returns the packet to the sender.
+3. When the packet is received back, the latency is calculated using the formula:  
+   **Latency = Current Timestamp - Creation Timestamp**  
 
+This approach has the advantage of relying solely on the originating clock, as system clocks can vary between different machines, providing a reliable measure of round-trip latency.
+
+### Potential Improvements
+
+An enhancement to this system could involve incorporating advanced time synchronization protocols, such as **Network Time Protocol (NTP)** or **Precision Time Protocol (PTP)**. These protocols could help align the server and client clocks more precisely, especially useful in high-stress network environments where accurate timing is essential. By reducing time discrepancies across systems, this approach would further improve the accuracy of latency measurements, leading to a more consistent and smooth gameplay experience.
 ---
 
 Previous page: [Graphic](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Graphic)<br>

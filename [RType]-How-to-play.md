@@ -57,6 +57,21 @@ Now you juste have to press `[S]` key on your keyboard to launch the game.
 
 ## Multiplayer
 
+As for the single player, you have to run a server specifying your host & port:
+
+```bash
+# Linux
+./r-type_server -H [HOST] -p [PORT]
+
+# Windows
+.\r-type_server.exe -H [HOST] -p [PORT]
+
+# Example
+
+./r-type_server -H 10.10.11.12 -p 8585
+```
+
+
 
 # Controls
 

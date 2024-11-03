@@ -170,7 +170,34 @@ The ```IRuntime``` interface defines essential methods that any rendering system
 
 **Window and Display Controls**
 
-* **```pollEvents()```**: Implement event polling to capture user inputs and window events.
+* **```setGameIcon(const std::string& filePath)```**: Set the window icon.
+* **```setMouseCursorVisible(bool visible)```**: Control the visibility of the mouse cursor.
+* **```FullScreenWindow(bool fullscreen)```**: Toggle fullscreen mode.
+* **```isWindowOpen()```**: Check if the window is open.
+* **```setFramerateLimit(unsigned int limit)```, ```setVerticalSyncEnabled(bool enabled)```**: Manage framerate and vertical synchronization.
+
+**Implementation Guidelines**
+
+When adding a new graphics library, ensure that all pure virtual methods in the ```IRuntime``` interface are implemented. This guarantees that the library integrates smoothly with the existing ECS (Entity-Component-System) framework.
+
+**Example of Compliance**
+
+Implementing a method from the interface might look like this:
+
+```
+class SDLRuntime : public RType::IRuntime {
+   public:
+    void pollEvents() override {
+        // Implementation using SDL's event handling.
+    }
+    bool getKey(KeyCode key) override {
+        // Implementation for key input using SDL.
+    }
+    // Implement other methods as required.
+};
+```
+
+By following these guidelines and implementing the IRuntime interface correctly, developers can extend the RType game engine to support various graphics libraries, enhancing its versatility and adaptability.
 
 ---
 

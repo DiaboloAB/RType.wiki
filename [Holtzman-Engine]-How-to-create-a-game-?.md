@@ -13,11 +13,11 @@ Using JSON to define game entities and components provides significant flexibili
 
 **Separation of Data and Logic**<br>
 
-By defining game entities in JSON and using C++ scripts for behavior, we separate data from logic. This is a common practice in game development because it allows for modularity and easier debugging:
+By defining game entities in JSON and using Lua scripts for behavior, we separate data from logic. This is a common practice in game development because it allows for modularity and easier debugging:
 
 - **Data** (such as the positions, textures, animations) is defined in the JSON.
 
-- **Logic** (like player movement, enemy behavior) is implemented in the C++ scripts that interact with the components in the JSON.
+- **Logic** (like player movement, enemy behavior) is implemented in the Lua scripts that interact with the components in the JSON.
 
 **Dynamically Creating Entities**<br>
 
@@ -31,7 +31,7 @@ In a team, multiple people can work on different aspects of the game: <br>
 
 - **Designers** can modify the JSON file to adjust visual elements, animations, or game parameters (such as health or hitbox sizes) without needing to touch the codebase.
 
-In summary, using JSON for defining game entities along with C++ scripts for behavior gives us a clean and modular approach to game development. It simplifies the process of adding and modifying game elements and keeps the codebase organized.
+In summary, using JSON for defining game entities along with Lua scripts for behavior gives us a clean and modular approach to game development. It simplifies the process of adding and modifying game elements and keeps the codebase organized.
 
 # **Challenges and Solutions**
 
@@ -92,132 +92,116 @@ In summary, using JSON for defining game entities along with C++ scripts for beh
 }
 
 ```
+# Detailed Explanation of the JSON Script
 
-## **Explanation of exemple Entities**<br>
+## General Structure
+This JSON script defines an entity called **player**. It specifies various components and scripts that dictate its behavior and properties in the game. The entity is marked as a `staticObject`, which may indicate specific characteristics in the game engine.
 
-**1. Entity "bullet"**<br>
+## Script Details
 
-Represents a bullet shot by the player.
-
-**Main components"**:<br>
-
-- **Transform**: Defines the initial position of the bullet.* 
-- **Hitbox**: Defines the size and shape of the hitbox for collision detection.
-- **Animator**: Describes the bullet animation, with a single frame.
-- **CppScripts**: Contains two scripts:
-    - MoveBullet: Handles the bullet movement.
-    - CollisionCheck: Handles collision detection.
-
-**2. Entity "enemy"**<br>
-
-Represents an enemy in the game.
-
-**Main components:"**:<br>
-
-- **Transform**: Defines the enemy's position.* 
-- **Hitbox**: Defines a hitbox for collisions with projectiles.
-- **Animator**: Defines the enemy's health points.
-- **Animator**: Defines two animations:
-    - default: The normal state of the enemy.
-    - damaged: The state when the enemy is hit.
-- **CppScripts**: Handles two aspects of enemy behavior:
-    - MoveEnemy: Controls the enemy's movement.
-    - EnemyAttack: Manages the enemy's attack behavior.
-
-**3. Entity "power_up"**<br>
-
-Represents a power-up that the player can shoot.
-
-**Main components"**:<br>
-
-- **Transform**: Defines the initial position of the power-up. 
-- **Hitbox**: Defines a small hitbox to detect when the player shoot.
-- **Animator**: A static animation with a single frame to display the power-up.
-- **CppScripts**: Contains the PowerUpEffect script, which applies the effect of the power-up when shoot by the player.
-
-## **Summary**<br>
-
-This example demonstrates how you can extend the game by adding additional entities like bullets, enemies, and power-ups while keeping the JSON structure simple and modular. The associated C++ scripts control movement, attacks, collisions, and power-up effects, providing a clean separation between game data (defined in JSON) and game logic (implemented in C++).
-
-## **Documentation for Creating Interaction Scripts in RType**<br>
-
-**Introduction**:<br>
-
-This documentation aims to explain how to develop and integrate custom C++ scripts to add dynamic interactions in the scenes of the RType game. Scripts enable responding to player inputs and altering the game state accordingly.
-
-**Prerequisites**:<br>
-- Basic knowledge of C++
-- Understanding of the RType project structure
-- Access to the JSON configuration files for scenes
-
-**Creating a C++ Script**:<br>
-Each script should be defined in a .h and .cpp file and must inherit from RType::ICppScript. Here is an example of a simple script:
-
+### 1. Tag
+```json
+"tag": "player"
 ```
-#ifndef HELLOWORLD_H
-#define HELLOWORLD_H
+- Used to identify the entity in the game, for example, for filtering or specific interactions.
 
-#include "ICppScript.h"
-#include <iostream>
-
-namespace RType {
-
-class HelloWorldScript : public RType::ICppScript {
-   public:
-    void update(mobs::Registry &registry, GameContext &gameContext) override;
-    void setEntity(mobs::Entity entity) override;
-
-   private:
-    mobs::Entity _entity;
-};
-
-}  // namespace RType
-
-#endif  // HELLOWORLD_H
-
+### 2. staticObject
+```json
+"staticObject": true
 ```
+- This property indicates that the object is static under certain conditions, which could be variable depending on the game engine's context.
 
-The script must implement at least the update method to define the logic to be executed at each game update.
-
+### 3. CPPScripts
+```json
+"CPPScripts": [
+  "MovePlayer",
+  "AnimPlayer",
+  "PlayerShoot"
+]
 ```
-#include "HelloWorldScript.h"
+- List of scripts that will be executed to control the player's behavior.
+  - **MovePlayer**: Handles the player's movement, including response to input commands.
+  - **AnimPlayer**: Manages the player's animation, changing sprites or animations based on actions.
+  - **PlayerShoot**: Controls the shooting action, including projectile logic and checking for ammunition or cooldowns.
 
-namespace RType {
+### 4. Components
 
-void HelloWorldScript::update(mobs::Registry &registry, GameContext &gameContext)
-{
-    if (gameContext._runtime->getKeyDown(KeyCode::H))
-    {
-        std::cout << "Hello, World! from " << _entity << std::endl;
-        gameContext._sceneManager._nextScene = "scene1.json";
-    }
+#### Transform
+```json
+"Transform": {
+  "position": [100, 100, 0],
+  "scale": [2, 2, 0],
+  "rotation": [0, 0, 0]
 }
+```
+- **position**: Initial coordinates of the entity in the 2D/3D game space.
+- **scale**: Size of the entity. A factor of `[2, 2, 0]` doubles its original size on the X and Y axes.
+- **rotation**: Initial orientation of the entity. Here, it is set to zero (no rotation).
 
-void HelloWorldScript::setEntity(mobs::Entity entity) 
-{
-    _entity = entity;
+#### NetworkData
+```json
+"NetworkData": {
+  "id": 0,
+  "authority": "client"
 }
-
-}  // namespace RType
 ```
+- **id**: Unique identifier for the entity, likely used for synchronization in a multiplayer context.
+- **authority**: Specifies who controls the entity. Here, it is the **client**, suggesting local player control.
 
-The script can be attached to an entity in a JSON configuration file for a scene:
-
+#### Collider
+```json
+"Collider": {
+  "size": [32, 16, 0],
+  "offset": [0, 0, 0],
+  "isTrigger": false,
+  "layerMask": "enemy"
+}
 ```
-{
-  "entities": [
+- **size**: Dimensions of the collider for collision detection.
+- **offset**: Offset from the entity's position to adjust the collider's placement.
+- **isTrigger**: Indicates if the collider is a **trigger** (a detection zone without physical collision). Here, `false` means it is physical.
+- **layerMask**: Defines which layer the collider interacts with, set to **enemy** here.
+
+#### Animator
+```json
+"Animator": {
+  "animations": [
     {
-      "name": "ExampleEntity",
-      "components": [
-        {
-          "type": "ScriptComponent",
-          "script": "HelloWorldScript"
-        }
-      ]
+      "name": "default",
+      "speed": 1,
+      "texture": "graphics/player/ship/idle.png",
+      "frameCount": 1,
+      "frameSize": [32, 16, 0],
+      "loop": true
+    },
+    {
+      "name": "down",
+      "speed": 1,
+      "texture": "graphics/player/ship/down.png",
+      "frameCount": 1,
+      "frameSize": [32, 16, 0],
+      "loop": false
+    },
+    {
+      "name": "up",
+      "speed": 1,
+      "texture": "graphics/player/ship/up.png",
+      "frameCount": 1,
+      "frameSize": [32, 16, 0],
+      "loop": false
     }
   ]
 }
 ```
+- **animations**: List of animations available for the player.
+  - **name**: Name of the animation (e.g., `default`, `down`, `up`).
+  - **speed**: Speed at which the animation plays.
+  - **texture**: Path to the texture file used for the animation.
+  - **frameCount**: Number of frames in the animation. Each animation here has a single frame.
+  - **frameSize**: Size of each frame in the animation.
+  - **loop**: Indicates whether the animation should loop or not.
 
-**Conclusion**:<br>
-Follow these steps to create and integrate new scripts into your scenes. Make sure to test each script individually to avoid errors in production.
+## Summary
+This JSON script configures a player entity in the game with scripts and components that handle movement, animation, shooting, and collision detection. This structure allows for a modular approach, making it easier to adjust and extend the entity's functionality without altering the game engine's source code.
+```
+

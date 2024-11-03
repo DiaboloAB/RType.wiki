@@ -26,6 +26,7 @@ To compile this project, you’ll need the following dependencies:
 - **Conan** for third-party dependencies.
 - **CMake** to build the project.
 - **GCC** or **Clang** to compile the project.
+- **Visual Studio 2022** to compile on windows
 
 ### Install Conan
 
@@ -228,30 +229,6 @@ If you want to run your server with a specific host and port, use the following 
 # Example
 .\r-type_server -p 4242 -H 127.0.0.2
 ```
-
-
-## If you want to build on windows
-
-you may need to change the executions policy of scripts on your machine.  
-To do that you need to launch a powershell as an administrator and run this command:  
-```bash
-Set-ExecutionPolicy -ExecutionPolicy bypass
-```
-
-another important prerequiste is having visual studio 2022 installed with the cpp package:  
-[visual studio dl link](https://visualstudio.microsoft.com/fr/)
-
-then run these commands:  
-```
-    conan profile detect --force
-    conan install . --output-folder=build/conan --build=missing -c "tools.system.package_manager:mode=install" -c "tools.system.package_manager:sudo=true"
-    cd build
-    cmake .. -G "Visual Studio 17 2022" -DCMAKE_TOOLCHAIN_FILE="conan/conan_toolchain.cmake"
-    cmake --build . --config Release
-```
-after that move the binary from /Release to the root of the project and have fun!
-
----
 
 Previous page: [RType Documentation](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-RType-Documentation)<br>
 Next page: [How to play](https://github.com/DiaboloAB/RType/wiki/%5BRType%5D-How-to-play) 

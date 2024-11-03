@@ -9,8 +9,6 @@
 - [Security](#security)
 - [Communication Examples](#communication-examples)
 
----
-
 ## Introduction
 
 <div style="text-align:center">

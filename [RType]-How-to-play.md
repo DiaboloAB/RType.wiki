@@ -80,7 +80,7 @@ As for the single player, you have to run a server specifying your host & port:
 ./r-type_server -H 10.10.11.12 -p 8585
 ```
 
-Then
+On the client you have to specify host and port of the server before clicking on `connect` button:
 
 ![image](https://github.com/user-attachments/assets/f8279b93-1f55-491b-a71d-cd0b9f0cd932)
 

@@ -130,6 +130,48 @@ This approach ensures that our codebase can adapt to different performance requi
 
 This design optimizes our game engine’s performance while providing flexibility in resource management and cross-library compatibility.
 
+# **Integrating a New Graphics Library with the RType Game Engine**
+
+To extend the RType game engine with a new graphics library, developers must adhere to the ```IRuntime``` interface provided by the project. This interface standardizes the methods needed for rendering, user input, and window control, ensuring compatibility and seamless integration with the existing architecture.
+
+**Overview of the ```IRuntime``` Interface**
+
+The ```IRuntime``` interface defines essential methods that any rendering system must implement. These methods handle various aspects of the rendering process, input polling, and window management. By implementing this interface, you can integrate different graphical libraries, such as SDL or OpenGL, while maintaining consistency with the RType game engine.
+
+**Key Requirements**
+* **Event Handling**: Implement methods to poll user input events and process window interactions.
+* **Rendering**: Implement methods for rendering shapes, sprites, and text to the window.
+* **Audio Management**: Implement methods for loading, playing, and unloading sound and music resources.
+* **Window Management**: Implement methods for window creation, title setting, and fullscreen toggling.
+* **Resource Handling**: Implement caching and resource management methods to efficiently manage textures, sounds, and shaders.
+
+# **Detailed Method Descriptions**
+**Event and Input Management**
+
+* **```pollEvents()```**: Implement event polling to capture user inputs and window events.
+* **```getKey(KeyCode key)```, ```getKeyUp(KeyCode key)```, ```getKeyDown(KeyCode key)```**: Implement these methods to handle keyboard input states.
+* **```getMousePosition()```**: Implement this method to retrieve the current position of the mouse cursor.
+
+**Rendering and Drawing**
+
+* **```clearWindow()```**: Clear the window to prepare for the next frame.
+* **```updateWindow()```**: Display the content rendered in the current frame.
+* **```drawRectangle(mlg::vec4& spriteCoords, bool full, const mlg::vec3& color)```**: Draw a rectangle with the specified attributes.
+* **```drawSprite(int spriteId, mlg::vec3 position, mlg::vec4 spriteRect, mlg::vec3 scale, float rotation)```**: Draw a sprite with specified properties.
+* **```drawText(int fontID, const std::string& textStr, const mlg::vec3 position, unsigned int fontSize, const mlg::vec3& color, bool centered)```**: Render text on the screen.
+
+**Resource Loading and Management**
+
+* **```loadFont(const std::string& filePath)```, ```loadSprite(const std::string& filePath)```, ```loadTexture(const std::string& filePath)```**: Implement these methods to load resources from file paths.
+* **```loadMusic(const std::string& filePath)```, ```playMusic(int musicID, bool loop)```, ```stopCurrentMusic()```, ```unloadMusic(int musicID)```**: Manage music loading, playback, and unloading.
+* **```loadSound(const std::string& filePath)```, ```playSound(int soundID)```, ```unloadSound(int soundID)```**: Handle sound effect loading and playback.
+* **```loadShader(const std::string& vertexShaderPath, const std::string& fragmentShaderPath)```, ```setShader(int shaderId)```, ```resetShader()```, ```unloadShader(int shaderId)```**: Draw a sprite with specified properties.
+* **```drawText(int fontID, const std::string& textStr, const mlg::vec3 position, unsigned int fontSize, const mlg::vec3& color, bool centered)```**: Implement shader management methods.
+
+**Window and Display Controls**
+
+* **```pollEvents()```**: Implement event polling to capture user inputs and window events.
+
 ---
 
 Previous page: [Holtzman Engine](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Holtzman-Engine-Documentation)  

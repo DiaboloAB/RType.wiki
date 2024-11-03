@@ -115,11 +115,11 @@ mkdir build && cd build
 ```
 3. Install dependencies:
 ```cmd
-conan install .. --output-folder=build\conan --build=missing
+conan install . --output-folder=build/conan --build=missing -c "tools.system.package_manager:mode=install" -c "tools.system.package_manager:sudo=true"
 ```
 4. Configure with CMake:
 ```cmd
-cmake .. -DCMAKE_TOOLCHAIN_FILE=conan\conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release
+cmake .. -G "Visual Studio 17 2022" -DCMAKE_TOOLCHAIN_FILE="conan/conan_toolchain.cmake" -DCMAKE_POLICY_DEFAULT_CMP0091=NEW
 ```
 5. Build the project
 ```cmd

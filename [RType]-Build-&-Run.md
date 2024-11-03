@@ -72,18 +72,37 @@ sudo apt install gcc
 sudo apt install clang
 ```
 
-## Build From source
+Building the Project
+Prerequisites
+CMake (3.10+)
+Conan (1.36+)
+Building on Linux
+Open a terminal and navigate to your project directory.
+cd path\to\your\project
+Create a build directory:
+mkdir build && cd build
+Install dependencies:
+conan install .. --output-folder=build/conan --build=missing
+Configure with CMake:
+cmake .. -DCMAKE_TOOLCHAIN_FILE=conan/conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release
+Build the project:
+cmake --build .
+Building on Windows
+Open a terminal and navigate to your project directory.
+cd path\to\your\project
+Create a build directory:
+mkdir build && cd build
+Install dependencies:
+conan install .. --output-folder=build\conan --build=missing
+Configure with CMake:
+cmake .. -DCMAKE_TOOLCHAIN_FILE=conan\conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release
+Build the project
+cmake --build . --config Release
+Customization
+To build with SDL, use:
 
-### Using the provided tools
+conan install .. -o graphics=SDL --output-folder=build/conan --build=missing
 
-To build the project using the provided tools, use the following commands:
-
-```bash
-git clone git@github.com:DiaboloAB/RType.git
-cd RType
-./tools.sh build  # if you are on linux
-./build.bat       # if you are on windows
-```
 
 ### Manual dependency installation
 

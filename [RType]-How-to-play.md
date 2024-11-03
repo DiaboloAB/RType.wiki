@@ -25,6 +25,15 @@ Here’s a polished version:
 
 Upon launching the game, you'll arrive at the main menu, where you can choose from several options:
 
+**Launch client**
+```bash
+# Linux
+./r-type_client
+
+# Windows
+.\r-type_client.exe
+```
+**Main menu options**
 ![Main Menu](https://github.com/user-attachments/assets/08b7524e-4605-4396-bffc-7f5052edc845)
 
 Here’s how to start a game.
@@ -71,6 +80,9 @@ As for the single player, you have to run a server specifying your host & port:
 ./r-type_server -H 10.10.11.12 -p 8585
 ```
 
+Then
+
+![image](https://github.com/user-attachments/assets/f8279b93-1f55-491b-a71d-cd0b9f0cd932)
 
 
 # Controls

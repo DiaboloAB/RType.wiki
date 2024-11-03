@@ -8,14 +8,19 @@
 - [ECS Integration](#ecs-integration)
 - [Packet Frequency](#packet-frequency)
 - [Latency Management](#latency-management)
-- [Features Implementation](#features-implementation)
-
 
 # Introduction
 
 This section details the role of the network within the engine, covering its integration with the ECS (Entity-Component-System) as well as the choices made to manage communication and data processing. It also explains how network features are integrated into the engine through scripts, systems, and components.
 
 # ECS Integration
+
+The network integration within the Holtzman Engine uses a combination of **systems**, **scripts**, and **components** to establish seamless communication between clients and servers. The Dimension library enables networking capabilities in the engine through carefully structured ECS (Entity-Component-System) elements:
+
+1. **Network Components**: Components, like `NetworkRoom`, provide core network functionality and resources needed by systems and scripts. For instance, `NetworkRoom` stores network resources such as room instances, packet factories, and ID management.
+
+Here is a example of a network component in the ECS:
+
 ```c++
 struct NetworkRoom
 {
@@ -27,6 +32,10 @@ struct NetworkRoom
     static constexpr const char* name = "NetworkRoom";
 };
 ```
+
+2. **Network Scripts**: Scripts, such as `ComServer`, are responsible for handling specific network-related behaviors within the ECS. These scripts update entities with network data, manage communication protocols, and interact with the core network components to synchronize game states.
+
+Here is a example of a network script in the ECS:
 
 ```c++
 class ComServer : public RType::ICppScript
@@ -41,6 +50,11 @@ class ComServer : public RType::ICppScript
    private:
 };
 ```
+
+3. **Network Systems**: Systems like `RoomSystem` coordinate the initialization, processing, and updating of network-related components and scripts within the ECS. Systems provide the main processing loop for network events, handling tasks such as packet management, latency tracking, and room synchronization.
+
+Here is a example of a network system in the ECS:
+
 ```c++
 class RoomSystem : public ISystem
 {
@@ -57,6 +71,9 @@ class RoomSystem : public ISystem
     bool _loadedOnce = false;
 };
 ```
+
+Together, these elements enable the Holtzman Engine to support dynamic, real-time networking by organizing network data flow and interactions in a modular, ECS-based approach. This integration allows for efficient handling of multiple clients, network scalability, and easy customization, essential for a robust multiplayer environment.
+
 
 # Packet Frequency
 ## Challenge

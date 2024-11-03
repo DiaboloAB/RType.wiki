@@ -68,8 +68,8 @@ For players with cognitive disabilities such as ADHD, dyslexia, or memory impair
 
 In our project, we prioritize accessibility to create an inclusive user experience. We have incorporated the following key features:
 
-Rebindable Keys: Users can customize key bindings to suit their preferences and needs, enhancing usability for individuals with various physical and cognitive requirements.
-Controller-Friendly UI: Our interface components and menus are fully navigable and operable using a controller, ensuring that users who prefer or rely on game controllers can interact seamlessly with the application.
+- Rebindable Keys: Users can customize key bindings to suit their preferences and needs, enhancing usability for individuals with various physical and cognitive requirements.
+- Controller-Friendly UI: Our interface components and menus are fully navigable and operable using a controller, ensuring that users who prefer or rely on game controllers can interact seamlessly with the application.
 These enhancements make our project more adaptable and user-friendly for a diverse range of users, aligning with best practices for accessibility in modern applications.
 
 ---

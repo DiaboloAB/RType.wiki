@@ -3,13 +3,13 @@
 </div>
 
 # Protocol
-## Summary
+# Summary
 - [Introduction](#introduction)
 - [Packet Choices](#packet-choices)
 - [Security](#security)
 - [Communication Examples](#communication-examples)
 
-## Introduction
+# Introduction
 
 <div style="text-align:center">
   <img src="https://github.com/user-attachments/assets/6c8ee8eb-a57f-47ca-9ec9-9de66a9b8fc6" width="400" alt="logo"/>
@@ -19,7 +19,7 @@ The Dimension library includes its own RFC protocol (based on UDP) for packet-ba
 
 > **Note:** Each packet mentioned here is documented in detail in the RFC. Be sure to review it for further clarification.
 
-## Packet Choices
+# Packet Choices
 
 To make the Dimension library as adaptable as possible, a set of default packets is provided to handle common cases found in various games. These packets are designed to cover essential events and actions, while still allowing developers to extend functionality as needed.
 
@@ -27,7 +27,7 @@ For example, the **ClientEvent** packet can be used for a wide range of user-tri
 
 Other general-purpose packets, such as **CreateEntity**, **MoveEntity**, and **DestroyEntity**, support fundamental game operations. However, developers are encouraged to create additional packet types tailored to their specific game mechanics if necessary. This flexibility enables the Dimension library to integrate smoothly with different engines while maintaining a robust base of default functionalities.
 
-## Security
+# Security
 
 As described in the RFC documentation, UDP inherently lacks acknowledgment for received packets, meaning packets can be lost or incomplete. To address this, Dimension includes an optional acknowledgment system for packets that require reliability.
 
@@ -37,9 +37,9 @@ Except for certain packets like **Ping** and **HiServer**—which are intended f
 
 This validation process is integrated into the Dimension library, so developers do not need to implement their own validation checks at the application level. This built-in feature allows the library to maintain network robustness without requiring additional work from the user.
 
-## Communication Examples
+# Communication Examples
 
-### Basic connection
+## Basic connection
 Here is an example connection sequence to establish connection between server & client.<br>
 
 ![image](https://github.com/user-attachments/assets/9ad4050e-9b9c-4901-820b-86c826f4ce82)
@@ -48,7 +48,7 @@ As soon as the client knows the server's host and port, it sends a connection at
 
 <br>Since the protocol is UDP only, packet loss is possible, so the server must ensure that the client has received the connection packet. To do this, acknowledgment packets (PacketValidation) are implemented. The server only finalizes the connection once the HiClient packet acknowledgment is received.
 
-### Game start example
+## Game start example
 
 Here is an example communication sequence of the protocol based on RType game.
 ![Start Game - Client - Server - Room](https://github.com/user-attachments/assets/526d87d1-eea2-4e8a-993b-0e1545d10c26)

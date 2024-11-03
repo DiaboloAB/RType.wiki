@@ -20,16 +20,15 @@ This section details the role of the network within the engine, covering its int
 # Packet Frequency
 ## Challenge
 
-One of the important challenge when it comes to develop network inside the ECS with Dimension library was: "Which packet to send & when".
-<br>For example, with a player movement the most common way to send with an UDP protocol is to send a packet each cycle like this.
+One of the main challenges in developing the ECS network with the Dimension library was determining **which packets to send and when**.<br>
+For example, in a basic UDP protocol, player movement might be handled by sending a packet every cycle, as shown below:
 
+![Movement Packets](https://github.com/user-attachments/assets/de6f4b23-57f6-4708-8508-820dcb2bb071)
 
-![image](https://github.com/user-attachments/assets/de6f4b23-57f6-4708-8508-820dcb2bb071)
+In this example, many packets are sent to ensure that if one is lost, the next packet will correct the movement issue.<br>
+However, in our development process, we aimed to **minimize the number of packets sent** to better handle a larger number of clients efficiently. 
 
-
-In this example, we send a lot of packets so even if we lost one packet of movement 
-
-
+## Solution
 
 ---
 

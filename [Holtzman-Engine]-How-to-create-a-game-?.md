@@ -2,6 +2,15 @@
   <img src="https://shmups.wiki/images/thumb/6/64/R-Type_Logo.png/500px-R-Type_Logo.png" width="400" alt="logo"/>
 </div>
 
+## Summary
+- [Introduction](#introduction)
+- [Challenges and Solutions](#challenges-and-solutions)
+- [Example](#example)
+- [Detailed Explanation of the JSON Script](#detailed-explanation-of-the-json-script)
+- [Summary](#summary)
+
+# **introduction**
+
 **Why Use JSON for This Setup ?**<br>
 The JSON is structured around a list of entities (entities). Each entity is composed of components that define its properties and behavior. The component-based architecture allows you to dynamically add or remove features from entities.
 
@@ -33,7 +42,7 @@ In a team, multiple people can work on different aspects of the game: <br>
 
 In summary, using JSON for defining game entities along with Lua scripts for behavior gives us a clean and modular approach to game development. It simplifies the process of adding and modifying game elements and keeps the codebase organized.
 
-# **Challenges and Solutions**
+# **Example**
 
 ```
 {

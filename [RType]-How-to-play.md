@@ -16,6 +16,48 @@ R-Type is a classic horizontal shoot-’em-up where you control a combat spacesh
 
 For a better idea of the gameplay, check out this video of the first level: [R-Type Level 1 Gameplay](https://youtu.be/pVWtI0426mU).
 
+
+Here’s a polished version:
+
+---
+
+# Launch a Game
+
+Upon launching the game, you'll arrive at the main menu, where you can choose from several options:
+
+![Main Menu](https://github.com/user-attachments/assets/08b7524e-4605-4396-bffc-7f5052edc845)
+
+Here’s how to start a game.
+
+## Singleplayer
+
+To start a singleplayer game, first launch a local server:
+
+```bash
+# Linux
+./r-type_server
+
+# Windows
+.\r-type_server.exe
+```
+
+> **Note:** The server is set to run locally, listening on port 8581 by default.
+
+Once the server is running, click on the `connect` button in the main menu:<br>
+![Connect Button](https://github.com/user-attachments/assets/a51e3332-4464-4b8a-8dbb-c69362b78217)
+
+You should then see the status `connected` appear on the screen:<br>
+![Connected Status](https://github.com/user-attachments/assets/fb9b6c4b-c2f6-4f91-a4f2-c054322315be)
+
+Once connected you have to create a lobby using the `Find Game` button:<br>
+![image](https://github.com/user-attachments/assets/1ab7da2f-4406-457a-8223-dcf6c8f56065)
+> **Note:** `Find Game` create automatically a lobby for the player since no one already exist.
+
+Now you juste have to press `[S]` key on your keyboard to launch the game.
+
+## Multiplayer
+
+
 # Controls
 
 > **Note** : These are the default keys, each key is modifiable into the [game settings](#settings).

@@ -105,11 +105,11 @@ The system use ```std::unordered_map``` and ```std::map``` data structures to s
 In addition, we maintain a cache of textures indexed by their file paths:
 * ```std::unordered_map<std::string, std::shared_ptr<sf::Texture>> _textures```
 
-*Resource lookup and ID mapping:*
+**Resource lookup and ID mapping:**
 
 * We use ```std::map<std::string, int>``` structures (e.g., ```_musicCache```, ```_soundCache```, ```_fontCache```, ```_shaderCache```) to map resource file paths to their corresponding IDs, facilitating quick access and preventing duplicate loads.
 
-*ID counters:*
+**ID counters:**
 
 * Integer counters such as ```_nextSpriteId```, ```_nextShaderId```, ```_nextFontId```, ```_nextMusicId```, and ```_nextSoundId``` ensure each resource receives a unique identifier when added to the cache.
 
@@ -117,12 +117,20 @@ In addition, we maintain a cache of textures indexed by their file paths:
 
 Our program is designed to be flexible and can be compiled with different graphics libraries, enhancing its adaptability to various environments and user needs. For example:
 
-* *SFML (Simple and Fast Multimedia Library)*: An alternative library that can be used for cross-platform development, allowing for similar functionality but with a different API.
+* **SFML (Simple and Fast Multimedia Library)**: An alternative library that can be used for cross-platform development, allowing for similar functionality but with a different API.
 
 This approach ensures that our codebase can adapt to different performance requirements and platform specifications by substituting SFML with SDL or other libraries as needed. The abstraction layer within our project is designed to seamlessly switch between these libraries without extensive code modifications, making the system versatile and maintainable.
 
-*Advantages of the System*
+**Advantages of the System**
 
-* *Improved Performance*: By caching assets, the system avoids repeated loading, reducing latency and enhancing real-time performance.
-* *Improved Performance*: By caching assets, the system avoids repeated loading, reducing latency and enhancing real-time performance.
-* *Improved Performance*: By caching assets, the system avoids repeated loading, reducing latency and enhancing real-time performance.
+* **Improved Performance**: By caching assets, the system avoids repeated loading, reducing latency and enhancing real-time performance.
+* **Memory Management:**: The use of std::shared_ptr ensures that resources are automatically freed when no longer in use, preventing memory leaks.
+* **Extensibility**: The modular structure allows for the easy integration of additional libraries and new types of resources.
+* **Scalability**: Unique ID assignment and mapped caches provide a scalable solution for handling a large number of resources efficiently.
+
+This design optimizes our game engine’s performance while providing flexibility in resource management and cross-library compatibility.
+
+---
+
+Previous page: [Holtzman Engine](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Holtzman-Engine-Documentation)  
+Next page: [Network](https://github.com/DiaboloAB/RType/wiki/%5BHoltzman-Engine%5D-Network)
